@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:45+00:00",
+ "updated": "2026-12-29T07:54+00:00",
  "airports": {
   "SGN": {
    "info": {
@@ -13,182 +13,110 @@
    },
    "airlabs": [
     {
-     "flight": "9G1969",
-     "airline": "9G",
-     "to": "PQC",
-     "dep_time": "2026-12-28 12:25",
-     "arr_time": "2026-12-28 13:25",
-     "status": "landed",
-     "delay": 19
-    },
-    {
-     "flight": "VN1390",
-     "airline": "VN",
-     "to": "UIH",
-     "dep_time": "2026-12-28 12:25",
-     "arr_time": "2026-12-28 13:35",
-     "status": "landed",
-     "delay": 19
-    },
-    {
-     "flight": "0V8089",
-     "airline": "0V",
-     "to": "VCS",
-     "dep_time": "2026-12-28 12:05",
-     "arr_time": "2026-12-28 13:05",
-     "status": "landed",
+     "flight": "K6825",
+     "airline": "K6",
+     "to": "SAI",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 14:20",
+     "status": "scheduled",
      "delay": null
-    },
-    {
-     "flight": "AF3318",
-     "airline": "AF",
-     "to": "UIH",
-     "dep_time": "2026-12-28 12:25",
-     "arr_time": "2026-12-28 13:35",
-     "status": "landed",
-     "delay": 19
-    },
-    {
-     "flight": "VN8089",
-     "airline": "VN",
-     "to": "VCS",
-     "dep_time": "2026-12-28 12:05",
-     "arr_time": "2026-12-28 13:05",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "0V8063",
-     "airline": "0V",
-     "to": "VCS",
-     "dep_time": "2026-12-28 12:20",
-     "arr_time": "2026-12-28 13:20",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "VN8063",
-     "airline": "VN",
-     "to": "VCS",
-     "dep_time": "2026-12-28 12:20",
-     "arr_time": "2026-12-28 13:20",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "VJ815",
-     "airline": "VJ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:10",
-     "arr_time": "2026-12-28 15:15",
-     "status": "active",
-     "delay": 42
-    },
-    {
-     "flight": "VJ327",
-     "airline": "VJ",
-     "to": "PQC",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 13:45",
-     "status": "landed",
-     "delay": 8
     },
     {
      "flight": "VN3825",
      "airline": "VN",
      "to": "SAI",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 14:00",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "K6825",
-     "airline": "K6",
-     "to": "SAI",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 14:00",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "TK9412",
-     "airline": "TK",
-     "to": "TPE",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:00",
-     "status": "active",
-     "delay": 12
-    },
-    {
-     "flight": "BR392",
-     "airline": "BR",
-     "to": "TPE",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:00",
-     "status": "active",
-     "delay": 12
-    },
-    {
-     "flight": "VU1140",
-     "airline": "VU",
-     "to": "VII",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 15:00",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "VN1827",
-     "airline": "VN",
-     "to": "PQC",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 14:10",
-     "status": "landed",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 14:20",
+     "status": "scheduled",
      "delay": null
     },
     {
      "flight": "VN248",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:10",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:10",
      "status": "active",
-     "delay": 5
+     "delay": 2
     },
     {
      "flight": "K63248",
      "airline": "K6",
      "to": "HAN",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:10",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:10",
      "status": "active",
-     "delay": 5
+     "delay": 2
     },
     {
      "flight": "CI8838",
      "airline": "CI",
      "to": "HAN",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:10",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:10",
      "status": "active",
-     "delay": 5
+     "delay": 2
     },
     {
-     "flight": "VN6442",
+     "flight": "GA9942",
+     "airline": "GA",
+     "to": "HAN",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:10",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "TK9412",
+     "airline": "TK",
+     "to": "TPE",
+     "dep_time": "2026-12-29 12:45",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 20
+    },
+    {
+     "flight": "BR392",
+     "airline": "BR",
+     "to": "TPE",
+     "dep_time": "2026-12-29 12:45",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 20
+    },
+    {
+     "flight": "VN7380",
      "airline": "VN",
-     "to": "HPH",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 15:20",
-     "status": "scheduled",
-     "delay": null
+     "to": "DLI",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 14:00",
+     "status": "landed",
+     "delay": 2
     },
     {
      "flight": "BL6442",
      "airline": "BL",
      "to": "HPH",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 15:20",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 15:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CZ6078",
+     "airline": "CZ",
+     "to": "PVG",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 18:20",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VN6442",
+     "airline": "VN",
+     "to": "HPH",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 15:20",
      "status": "scheduled",
      "delay": null
     },
@@ -196,215 +124,125 @@
      "flight": "VN3542",
      "airline": "VN",
      "to": "PVG",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 18:20",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 18:20",
      "status": "active",
-     "delay": 2
-    },
-    {
-     "flight": "CZ6078",
-     "airline": "CZ",
-     "to": "PVG",
-     "dep_time": "2026-12-28 13:10",
-     "arr_time": "2026-12-28 18:20",
-     "status": "active",
-     "delay": 2
-    },
-    {
-     "flight": "VU254",
-     "airline": "VU",
-     "to": "DAD",
-     "dep_time": "2026-12-28 13:20",
-     "arr_time": "2026-12-28 14:45",
-     "status": "landed",
      "delay": null
     },
     {
-     "flight": "BL6154",
-     "airline": "BL",
-     "to": "CXR",
-     "dep_time": "2026-12-28 09:40",
-     "arr_time": "2026-12-28 10:50",
-     "status": "landed",
-     "delay": 221
-    },
-    {
-     "flight": "VN6154",
-     "airline": "VN",
-     "to": "CXR",
-     "dep_time": "2026-12-28 09:40",
-     "arr_time": "2026-12-28 10:50",
-     "status": "landed",
-     "delay": 221
+     "flight": "VU1140",
+     "airline": "VU",
+     "to": "VII",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 15:00",
+     "status": "active",
+     "delay": 1
     },
     {
      "flight": "VJ807",
      "airline": "VJ",
      "to": "BKK",
-     "dep_time": "2026-12-28 13:25",
-     "arr_time": "2026-12-28 14:55",
+     "dep_time": "2026-12-29 13:25",
+     "arr_time": "2026-12-29 14:55",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VJ1883",
-     "airline": "VJ",
-     "to": "CNX",
-     "dep_time": "2026-12-28 13:25",
-     "arr_time": "2026-12-28 15:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "AK1493",
-     "airline": "AK",
-     "to": "JHB",
-     "dep_time": "2026-12-28 13:25",
-     "arr_time": "2026-12-28 16:20",
+     "flight": "9G842",
+     "airline": "9G",
+     "to": "HAN",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 15:40",
      "status": "active",
      "delay": 3
-    },
-    {
-     "flight": "VJ278",
-     "airline": "VJ",
-     "to": "HPH",
-     "dep_time": "2026-12-28 12:00",
-     "arr_time": "2026-12-28 14:00",
-     "status": "active",
-     "delay": 90
-    },
-    {
-     "flight": "AK1503",
-     "airline": "AK",
-     "to": "PEN",
-     "dep_time": "2026-12-28 13:30",
-     "arr_time": "2026-12-28 16:15",
-     "status": "active",
-     "delay": 2
-    },
-    {
-     "flight": "VN1394",
-     "airline": "VN",
-     "to": "UIH",
-     "dep_time": "2026-12-28 13:35",
-     "arr_time": "2026-12-28 14:45",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "VN594",
-     "airline": "VN",
-     "to": "HKG",
-     "dep_time": "2026-12-28 13:40",
-     "arr_time": "2026-12-28 17:25",
-     "status": "active",
-     "delay": 3
-    },
-    {
-     "flight": "KE470",
-     "airline": "KE",
-     "to": "ICN",
-     "dep_time": "2026-12-28 12:10",
-     "arr_time": "2026-12-28 19:20",
-     "status": "active",
-     "delay": 94
     },
     {
      "flight": "VJ842",
      "airline": "VJ",
      "to": "TPE",
-     "dep_time": "2026-12-28 13:35",
-     "arr_time": "2026-12-28 18:00",
-     "status": "active",
-     "delay": 18
-    },
-    {
-     "flight": "9C7558",
-     "airline": "9C",
-     "to": "PVG",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 19:00",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VN1266",
-     "airline": "VN",
-     "to": "VII",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 15:45",
+     "dep_time": "2026-12-29 13:35",
+     "arr_time": "2026-12-29 18:00",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "CI8756",
-     "airline": "CI",
-     "to": "VII",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 15:45",
-     "status": "scheduled",
-     "delay": null
+     "flight": "AK1503",
+     "airline": "AK",
+     "to": "PEN",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 16:15",
+     "status": "active",
+     "delay": 5
     },
     {
-     "flight": "VN132",
-     "airline": "VN",
-     "to": "DAD",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 15:15",
+     "flight": "AK527",
+     "airline": "AK",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:25",
+     "arr_time": "2026-12-29 16:35",
      "status": "active",
-     "delay": 2
+     "delay": 12
+    },
+    {
+     "flight": "VN1827",
+     "airline": "VN",
+     "to": "PQC",
+     "dep_time": "2026-12-29 13:10",
+     "arr_time": "2026-12-29 14:10",
+     "status": "landed",
+     "delay": 33
     },
     {
      "flight": "CI8992",
      "airline": "CI",
      "to": "DAD",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 15:15",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 14:50",
      "status": "active",
-     "delay": 2
+     "delay": 15
+    },
+    {
+     "flight": "K63132",
+     "airline": "K6",
+     "to": "DAD",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 14:50",
+     "status": "active",
+     "delay": 15
+    },
+    {
+     "flight": "VN132",
+     "airline": "VN",
+     "to": "DAD",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 14:50",
+     "status": "active",
+     "delay": 15
+    },
+    {
+     "flight": "VN1394",
+     "airline": "VN",
+     "to": "UIH",
+     "dep_time": "2026-12-29 13:35",
+     "arr_time": "2026-12-29 14:45",
+     "status": "landed",
+     "delay": 12
     },
     {
      "flight": "VN1833",
      "airline": "VN",
      "to": "PQC",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 15:00",
-     "status": "scheduled",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 15:00",
+     "status": "landed",
      "delay": null
     },
     {
-     "flight": "VN7380",
-     "airline": "VN",
-     "to": "DLI",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 14:00",
-     "status": "active",
-     "delay": 58
-    },
-    {
-     "flight": "CI8814",
-     "airline": "CI",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 16:10",
-     "status": "active",
-     "delay": 3
-    },
-    {
-     "flight": "K63214",
-     "airline": "K6",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 16:10",
-     "status": "active",
-     "delay": 3
-    },
-    {
-     "flight": "VN214",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 16:10",
+     "flight": "CA7954",
+     "airline": "CA",
+     "to": "SZX",
+     "dep_time": "2026-12-29 13:50",
+     "arr_time": "2026-12-29 17:35",
      "status": "active",
      "delay": 3
     },
@@ -412,152 +250,80 @@
      "flight": "ZH114",
      "airline": "ZH",
      "to": "SZX",
-     "dep_time": "2026-12-28 13:50",
-     "arr_time": "2026-12-28 17:35",
+     "dep_time": "2026-12-29 13:50",
+     "arr_time": "2026-12-29 17:35",
      "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "CA7954",
-     "airline": "CA",
-     "to": "SZX",
-     "dep_time": "2026-12-28 13:50",
-     "arr_time": "2026-12-28 17:35",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VJ376",
-     "airline": "VJ",
-     "to": "VCL",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 15:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ306",
-     "airline": "VJ",
-     "to": "HUI",
-     "dep_time": "2026-12-28 14:15",
-     "arr_time": "2026-12-28 15:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN655",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 17:15",
-     "status": "active",
-     "delay": 15
-    },
-    {
-     "flight": "BL6044",
-     "airline": "BL",
-     "to": "DAD",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 15:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN1422",
-     "airline": "VN",
-     "to": "PXU",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 15:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "GA9605",
-     "airline": "GA",
-     "to": "SIN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 17:15",
-     "status": "active",
-     "delay": 15
-    },
-    {
-     "flight": "EY7311",
-     "airline": "EY",
-     "to": "SIN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 17:15",
-     "status": "active",
-     "delay": 15
-    },
-    {
-     "flight": "VJ642",
-     "airline": "VJ",
-     "to": "DAD",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 15:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SQ5355",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 17:15",
-     "status": "active",
-     "delay": 15
-    },
-    {
-     "flight": "9G1975",
-     "airline": "9G",
-     "to": "PQC",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 15:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN6044",
-     "airline": "VN",
-     "to": "DAD",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 15:55",
-     "status": "scheduled",
-     "delay": null
+     "delay": 3
     },
     {
      "flight": "VJ138",
      "airline": "VJ",
      "to": "HAN",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 16:10",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 16:05",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN1266",
+     "airline": "VN",
+     "to": "VII",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 15:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CI8756",
+     "airline": "CI",
+     "to": "VII",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 15:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VU254",
+     "airline": "VU",
+     "to": "DAD",
+     "dep_time": "2026-12-29 13:20",
+     "arr_time": "2026-12-29 14:45",
      "status": "active",
-     "delay": 26
+     "delay": null
+    },
+    {
+     "flight": "JL5753",
+     "airline": "JL",
+     "to": "HAN",
+     "dep_time": "2026-12-29 09:40",
+     "arr_time": "2026-12-29 11:50",
+     "status": "active",
+     "delay": 258
+    },
+    {
+     "flight": "VJ1138",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 09:40",
+     "arr_time": "2026-12-29 11:50",
+     "status": "active",
+     "delay": 258
+    },
+    {
+     "flight": "DR5052",
+     "airline": "DR",
+     "to": "LJG",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 18:00",
+     "status": "active",
+     "delay": 1
     },
     {
      "flight": "0V8097",
      "airline": "0V",
      "to": "VCS",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 15:00",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VN3040",
-     "airline": "VN",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:30",
-     "arr_time": "2026-12-28 18:10",
-     "status": "active",
-     "delay": 2
-    },
-    {
-     "flight": "CZ8466",
-     "airline": "CZ",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:30",
-     "arr_time": "2026-12-28 18:10",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 15:00",
      "status": "active",
      "delay": 2
     },
@@ -565,17 +331,206 @@
      "flight": "VN8097",
      "airline": "VN",
      "to": "VCS",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 15:00",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 15:00",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "K63214",
+     "airline": "K6",
+     "to": "HAN",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 16:10",
+     "status": "active",
+     "delay": 7
+    },
+    {
+     "flight": "BL6154",
+     "airline": "BL",
+     "to": "CXR",
+     "dep_time": "2026-12-29 09:40",
+     "arr_time": "2026-12-29 10:50",
+     "status": "landed",
+     "delay": null
+    },
+    {
+     "flight": "VN6154",
+     "airline": "VN",
+     "to": "CXR",
+     "dep_time": "2026-12-29 09:40",
+     "arr_time": "2026-12-29 10:50",
+     "status": "landed",
+     "delay": null
+    },
+    {
+     "flight": "VN214",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 16:10",
+     "status": "active",
+     "delay": 7
+    },
+    {
+     "flight": "CI8814",
+     "airline": "CI",
+     "to": "HAN",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 16:10",
+     "status": "active",
+     "delay": 7
+    },
+    {
+     "flight": "VJ803",
+     "airline": "VJ",
+     "to": "BKK",
+     "dep_time": "2026-12-29 11:30",
+     "arr_time": "2026-12-29 13:00",
+     "status": "active",
+     "delay": 159
+    },
+    {
+     "flight": "VJ376",
+     "airline": "VJ",
+     "to": "VCL",
+     "dep_time": "2026-12-29 14:10",
+     "arr_time": "2026-12-29 15:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "BI382",
+     "airline": "BI",
+     "to": "BWN",
+     "dep_time": "2026-12-29 14:05",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 6
+    },
+    {
+     "flight": "VJ308",
+     "airline": "VJ",
+     "to": "HUI",
+     "dep_time": "2026-12-29 07:10",
+     "arr_time": "2026-12-29 08:35",
      "status": "active",
      "delay": null
+    },
+    {
+     "flight": "VJ809",
+     "airline": "VJ",
+     "to": "HKT",
+     "dep_time": "2026-12-29 11:15",
+     "arr_time": "2026-12-29 13:10",
+     "status": "active",
+     "delay": 180
+    },
+    {
+     "flight": "VN594",
+     "airline": "VN",
+     "to": "HKG",
+     "dep_time": "2026-12-29 13:40",
+     "arr_time": "2026-12-29 17:25",
+     "status": "active",
+     "delay": 38
+    },
+    {
+     "flight": "KE472",
+     "airline": "KE",
+     "to": "ICN",
+     "dep_time": "2026-12-29 14:05",
+     "arr_time": "2026-12-29 21:15",
+     "status": "active",
+     "delay": 15
+    },
+    {
+     "flight": "VN3402",
+     "airline": "VN",
+     "to": "ICN",
+     "dep_time": "2026-12-29 14:05",
+     "arr_time": "2026-12-29 21:15",
+     "status": "active",
+     "delay": 15
+    },
+    {
+     "flight": "DL7816",
+     "airline": "DL",
+     "to": "ICN",
+     "dep_time": "2026-12-29 14:05",
+     "arr_time": "2026-12-29 21:15",
+     "status": "active",
+     "delay": 15
+    },
+    {
+     "flight": "EY7311",
+     "airline": "EY",
+     "to": "SIN",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 17:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "BL6044",
+     "airline": "BL",
+     "to": "DAD",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 15:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "SQ5355",
+     "airline": "SQ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 17:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN6044",
+     "airline": "VN",
+     "to": "DAD",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 15:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "GA9605",
+     "airline": "GA",
+     "to": "SIN",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 17:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN655",
+     "airline": "VN",
+     "to": "SIN",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 17:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "9G1975",
+     "airline": "9G",
+     "to": "PQC",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 15:30",
+     "status": "active",
+     "delay": 2
     },
     {
      "flight": "AY6673",
      "airline": "AY",
      "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
      "status": "active",
      "delay": null
     },
@@ -583,17 +538,8 @@
      "flight": "B66574",
      "airline": "B6",
      "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "WB1516",
-     "airline": "WB",
-     "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
      "status": "active",
      "delay": null
     },
@@ -601,35 +547,8 @@
      "flight": "IB6290",
      "airline": "IB",
      "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "LA5296",
-     "airline": "LA",
-     "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "AA8259",
-     "airline": "AA",
-     "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "BA2353",
-     "airline": "BA",
-     "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
      "status": "active",
      "delay": null
     },
@@ -637,125 +556,89 @@
      "flight": "QR970",
      "airline": "QR",
      "to": "KTI",
-     "dep_time": "2026-12-28 14:35",
-     "arr_time": "2026-12-28 15:25",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
      "status": "active",
      "delay": null
     },
     {
-     "flight": "VJ146",
+     "flight": "LA5296",
+     "airline": "LA",
+     "to": "KTI",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "WB1516",
+     "airline": "WB",
+     "to": "KTI",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "AA8259",
+     "airline": "AA",
+     "to": "KTI",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "BA2353",
+     "airline": "BA",
+     "to": "KTI",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VJ142",
      "airline": "VJ",
      "to": "HAN",
-     "dep_time": "2026-12-28 14:45",
-     "arr_time": "2026-12-28 16:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN250",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 15:00",
-     "arr_time": "2026-12-28 17:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63250",
-     "airline": "K6",
-     "to": "HAN",
-     "dep_time": "2026-12-28 15:00",
-     "arr_time": "2026-12-28 17:10",
-     "status": "scheduled",
-     "delay": null
+     "dep_time": "2026-12-29 10:40",
+     "arr_time": "2026-12-29 12:50",
+     "status": "active",
+     "delay": 233
     },
     {
      "flight": "VJ876",
      "airline": "VJ",
      "to": "HKG",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 14:35",
+     "arr_time": "2026-12-29 18:15",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "0V8087",
-     "airline": "0V",
-     "to": "VCS",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 16:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN8087",
+     "flight": "VN3040",
      "airline": "VN",
-     "to": "VCS",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 16:10",
-     "status": "scheduled",
-     "delay": null
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:30",
+     "arr_time": "2026-12-29 18:15",
+     "status": "active",
+     "delay": 9
     },
     {
-     "flight": "KE472",
-     "airline": "KE",
-     "to": "ICN",
-     "dep_time": "2026-12-28 14:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 70
+     "flight": "CZ8466",
+     "airline": "CZ",
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:30",
+     "arr_time": "2026-12-29 18:15",
+     "status": "active",
+     "delay": 9
     },
     {
-     "flight": "VN3402",
-     "airline": "VN",
-     "to": "ICN",
-     "dep_time": "2026-12-28 14:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 70
-    },
-    {
-     "flight": "VN8093",
-     "airline": "VN",
-     "to": "VCS",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "0V8093",
-     "airline": "0V",
-     "to": "VCS",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "DL7816",
-     "airline": "DL",
-     "to": "ICN",
-     "dep_time": "2026-12-28 14:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 70
-    },
-    {
-     "flight": "VN1829",
-     "airline": "VN",
-     "to": "PQC",
-     "dep_time": "2026-12-28 15:20",
-     "arr_time": "2026-12-28 16:20",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN791",
-     "airline": "VN",
-     "to": "PER",
-     "dep_time": "2026-12-28 15:20",
-     "arr_time": "2026-12-28 22:30",
+     "flight": "VJ262",
+     "airline": "VJ",
+     "to": "VDH",
+     "dep_time": "2026-12-29 14:45",
+     "arr_time": "2026-12-29 16:20",
      "status": "scheduled",
      "delay": null
     },
@@ -763,44 +646,89 @@
      "flight": "VJ226",
      "airline": "VJ",
      "to": "VII",
-     "dep_time": "2026-12-28 15:20",
-     "arr_time": "2026-12-28 17:10",
+     "dep_time": "2026-12-29 14:45",
+     "arr_time": "2026-12-29 16:35",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "0V8026",
+     "flight": "VJ642",
+     "airline": "VJ",
+     "to": "DAD",
+     "dep_time": "2026-12-29 14:55",
+     "arr_time": "2026-12-29 16:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "0V8093",
      "airline": "0V",
-     "to": "DLI",
-     "dep_time": "2026-12-28 15:25",
-     "arr_time": "2026-12-28 16:30",
+     "to": "VCS",
+     "dep_time": "2026-12-29 14:55",
+     "arr_time": "2026-12-29 16:15",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN8026",
+     "flight": "VN8093",
      "airline": "VN",
-     "to": "DLI",
-     "dep_time": "2026-12-28 15:25",
-     "arr_time": "2026-12-28 16:30",
+     "to": "VCS",
+     "dep_time": "2026-12-29 14:55",
+     "arr_time": "2026-12-29 16:15",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN232",
+     "flight": "VN250",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 15:30",
-     "arr_time": "2026-12-28 17:40",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "BR396",
-     "airline": "BR",
-     "to": "TPE",
-     "dep_time": "2026-12-28 15:35",
-     "arr_time": "2026-12-28 19:55",
+     "flight": "VJ152",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "JL5757",
+     "airline": "JL",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "K63250",
+     "airline": "K6",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN8087",
+     "airline": "VN",
+     "to": "VCS",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 16:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "0V8087",
+     "airline": "0V",
+     "to": "VCS",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 16:10",
      "status": "scheduled",
      "delay": null
     },
@@ -808,17 +736,17 @@
      "flight": "CI9074",
      "airline": "CI",
      "to": "DAD",
-     "dep_time": "2026-12-28 15:35",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:35",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "TK9468",
-     "airline": "TK",
-     "to": "TPE",
-     "dep_time": "2026-12-28 15:35",
-     "arr_time": "2026-12-28 19:55",
+     "flight": "VN1422",
+     "airline": "VN",
+     "to": "PXU",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:25",
      "status": "scheduled",
      "delay": null
     },
@@ -826,8 +754,89 @@
      "flight": "VN134",
      "airline": "VN",
      "to": "DAD",
-     "dep_time": "2026-12-28 15:35",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ600",
+     "airline": "VJ",
+     "to": "CXR",
+     "dep_time": "2026-12-29 15:20",
+     "arr_time": "2026-12-29 16:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN1829",
+     "airline": "VN",
+     "to": "PQC",
+     "dep_time": "2026-12-29 15:20",
+     "arr_time": "2026-12-29 16:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN8069",
+     "airline": "VN",
+     "to": "VCS",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 16:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "0V8069",
+     "airline": "0V",
+     "to": "VCS",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 16:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN232",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:30",
+     "arr_time": "2026-12-29 17:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN1374",
+     "airline": "VN",
+     "to": "HUI",
+     "dep_time": "2026-12-29 15:35",
+     "arr_time": "2026-12-29 17:05",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "TK9468",
+     "airline": "TK",
+     "to": "TPE",
+     "dep_time": "2026-12-29 15:35",
+     "arr_time": "2026-12-29 19:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "BR396",
+     "airline": "BR",
+     "to": "TPE",
+     "dep_time": "2026-12-29 15:35",
+     "arr_time": "2026-12-29 19:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "9G854",
+     "airline": "9G",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:40",
+     "arr_time": "2026-12-29 17:50",
      "status": "scheduled",
      "delay": null
     },
@@ -835,26 +844,8 @@
      "flight": "9G400",
      "airline": "9G",
      "to": "ICN",
-     "dep_time": "2026-12-28 15:40",
-     "arr_time": "2026-12-28 22:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "AC5939",
-     "airline": "AC",
-     "to": "SIN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SV6032",
-     "airline": "SV",
-     "to": "KUL",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 15:40",
+     "arr_time": "2026-12-29 22:40",
      "status": "scheduled",
      "delay": null
     },
@@ -862,26 +853,17 @@
      "flight": "SQ8539",
      "airline": "SQ",
      "to": "SIN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "EY7309",
-     "airline": "EY",
+     "flight": "SV6032",
+     "airline": "SV",
      "to": "KUL",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "TR553",
-     "airline": "TR",
-     "to": "SIN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": null
     },
@@ -889,8 +871,17 @@
      "flight": "VN679",
      "airline": "VN",
      "to": "KUL",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AC5939",
+     "airline": "AC",
+     "to": "SIN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": null
     },
@@ -898,100 +889,82 @@
      "flight": "AF3301",
      "airline": "AF",
      "to": "KUL",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:50",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VJ325",
-     "airline": "VJ",
-     "to": "PQC",
-     "dep_time": "2026-12-28 15:50",
-     "arr_time": "2026-12-28 16:50",
+     "flight": "TR553",
+     "airline": "TR",
+     "to": "SIN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "EY7309",
+     "airline": "EY",
+     "to": "KUL",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": null
     }
    ],
    "aviationstack": [
     {
-     "flight": "GA9941",
-     "airline": "GA",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 19:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "K63657",
-     "airline": "K6",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 19:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "SV6827",
-     "airline": "SV",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 19:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "H14103",
+     "flight": "H14382",
      "airline": "H1",
      "to": "DAD",
-     "dep_time": "2026-12-28 19:10",
-     "arr_time": "2026-12-28 20:30",
-     "status": "cancelled",
-     "delay": null
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": 10
     },
     {
-     "flight": "W24630",
+     "flight": "W24628",
      "airline": "W2",
      "to": "DAD",
-     "dep_time": "2026-12-28 19:10",
-     "arr_time": "2026-12-28 20:30",
-     "status": "cancelled",
-     "delay": null
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": 10
     },
     {
-     "flight": "A12630",
+     "flight": "A12628",
      "airline": "A1",
      "to": "DAD",
-     "dep_time": "2026-12-28 19:10",
-     "arr_time": "2026-12-28 20:30",
-     "status": "cancelled",
-     "delay": null
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "CI9026",
+     "airline": "CI",
+     "to": "KHH",
+     "dep_time": "2026-12-29 17:45",
+     "arr_time": "2026-12-29 21:45",
+     "status": "scheduled",
+     "delay": 0
     },
     {
      "flight": "K63815",
      "airline": "K6",
      "to": "SAI",
-     "dep_time": "2026-12-28 19:50",
-     "arr_time": "2026-12-28 20:50",
+     "dep_time": "2026-12-29 19:30",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
-     "delay": null
+     "delay": 0
     },
     {
-     "flight": "CI9570",
-     "airline": "CI",
-     "to": "TPE",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 21:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ1360",
-     "airline": "VJ",
-     "to": "DLI",
-     "dep_time": "2026-12-28 21:05",
-     "arr_time": "2026-12-28 22:00",
+     "flight": "VN781",
+     "airline": "VN",
+     "to": "MEL",
+     "dep_time": "2026-12-29 21:05",
+     "arr_time": "2026-12-30 09:25",
      "status": "scheduled",
      "delay": null
     },
@@ -999,35 +972,44 @@
      "flight": "VN260",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:10",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-29 23:10",
      "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ337",
+     "airline": "VJ",
+     "to": "PQC",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-29 22:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ212",
+     "airline": "VJ",
+     "to": "VII",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-29 22:50",
+     "status": "cancelled",
      "delay": null
     },
     {
      "flight": "VN148",
      "airline": "VN",
      "to": "DAD",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 22:15",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-29 22:15",
      "status": "scheduled",
      "delay": 10
-    },
-    {
-     "flight": "VJ212",
-     "airline": "VJ",
-     "to": "VII",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-28 22:45",
-     "status": "scheduled",
-     "delay": null
     },
     {
      "flight": "AI2389",
      "airline": "AI",
      "to": "DEL",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-29 00:55",
+     "dep_time": "2026-12-29 20:55",
+     "arr_time": "2026-12-30 00:55",
      "status": "scheduled",
      "delay": null
     },
@@ -1035,8 +1017,8 @@
      "flight": "9G880",
      "airline": "9G",
      "to": "HAN",
-     "dep_time": "2026-12-28 20:45",
-     "arr_time": "2026-12-28 22:55",
+     "dep_time": "2026-12-29 20:45",
+     "arr_time": "2026-12-29 22:55",
      "status": "scheduled",
      "delay": null
     },
@@ -1044,8 +1026,8 @@
      "flight": "9G990",
      "airline": "9G",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:45",
-     "arr_time": "2026-12-28 22:10",
+     "dep_time": "2026-12-29 20:45",
+     "arr_time": "2026-12-29 22:10",
      "status": "scheduled",
      "delay": 0
     },
@@ -1053,17 +1035,26 @@
      "flight": "VN1835",
      "airline": "VN",
      "to": "PQC",
-     "dep_time": "2026-12-28 20:40",
-     "arr_time": "2026-12-28 21:40",
+     "dep_time": "2026-12-29 20:40",
+     "arr_time": "2026-12-29 21:40",
      "status": "scheduled",
-     "delay": 10
+     "delay": null
     },
     {
-     "flight": "VN1376",
+     "flight": "8M453",
+     "airline": "8M",
+     "to": "RGN",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 22:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN256",
      "airline": "VN",
-     "to": "HUI",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 22:00",
+     "to": "HAN",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 23:50",
      "status": "scheduled",
      "delay": null
     },
@@ -1071,17 +1062,17 @@
      "flight": "AK525",
      "airline": "AK",
      "to": "KUL",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 23:30",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 23:30",
      "status": "scheduled",
      "delay": 0
     },
     {
-     "flight": "VN256",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 22:40",
+     "flight": "VJ1604",
+     "airline": "VJ",
+     "to": "CXR",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 21:30",
      "status": "cancelled",
      "delay": null
     },
@@ -1089,8 +1080,224 @@
      "flight": "K6829",
      "airline": "K6",
      "to": "SAI",
-     "dep_time": "2026-12-28 20:20",
-     "arr_time": "2026-12-28 21:45",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 21:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ632",
+     "airline": "VJ",
+     "to": "DAD",
+     "dep_time": "2026-12-29 20:10",
+     "arr_time": "2026-12-29 21:30",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "TG557",
+     "airline": "TG",
+     "to": "BKK",
+     "dep_time": "2026-12-29 20:10",
+     "arr_time": "2026-12-29 21:35",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "0V8097",
+     "airline": "0V",
+     "to": "VCS",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 15:00",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "BL6154",
+     "airline": "BL",
+     "to": "CXR",
+     "dep_time": "2026-12-29 13:25",
+     "arr_time": "2026-12-29 14:35",
+     "status": "active",
+     "delay": 42
+    },
+    {
+     "flight": "K63142",
+     "airline": "K6",
+     "to": "DAD",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:25",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "PR3355",
+     "airline": "PR",
+     "to": "DAD",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:25",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "CI8972",
+     "airline": "CI",
+     "to": "DAD",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:25",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "H14159",
+     "airline": "H1",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 19:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "W24622",
+     "airline": "W2",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 19:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "A12622",
+     "airline": "A1",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 19:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "QV4622",
+     "airline": "QV",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 19:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "K63250",
+     "airline": "K6",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
+     "status": "active",
+     "delay": 10
+    },
+    {
+     "flight": "H14298",
+     "airline": "H1",
+     "to": "HPH",
+     "dep_time": "2026-12-29 20:40",
+     "arr_time": "2026-12-29 22:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "W24276",
+     "airline": "W2",
+     "to": "HPH",
+     "dep_time": "2026-12-29 20:40",
+     "arr_time": "2026-12-29 22:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "A12276",
+     "airline": "A1",
+     "to": "HPH",
+     "dep_time": "2026-12-29 20:40",
+     "arr_time": "2026-12-29 22:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "W16043",
+     "airline": "W1",
+     "to": "HPH",
+     "dep_time": "2026-12-29 18:00",
+     "arr_time": "2026-12-29 20:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AF4136",
+     "airline": "AF",
+     "to": "HPH",
+     "dep_time": "2026-12-29 17:10",
+     "arr_time": "2026-12-29 19:20",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "PR3362",
+     "airline": "PR",
+     "to": "DAD",
+     "dep_time": "2026-12-29 17:10",
+     "arr_time": "2026-12-29 18:30",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "AF9202",
+     "airline": "AF",
+     "to": "BMV",
+     "dep_time": "2026-12-29 18:50",
+     "arr_time": "2026-12-29 19:50",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "VJ156",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 20:05",
+     "arr_time": "2026-12-29 22:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN220",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 22:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ1602",
+     "airline": "VJ",
+     "to": "CXR",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 21:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "SQ185",
+     "airline": "SQ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 19:55",
+     "arr_time": "2026-12-29 22:55",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "9G876",
+     "airline": "9G",
+     "to": "HAN",
+     "dep_time": "2026-12-29 19:55",
+     "arr_time": "2026-12-29 22:15",
      "status": "scheduled",
      "delay": null
     },
@@ -1098,271 +1305,64 @@
      "flight": "VN146",
      "airline": "VN",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-28 21:30",
+     "dep_time": "2026-12-29 19:50",
+     "arr_time": "2026-12-29 21:10",
      "status": "scheduled",
-     "delay": 10
+     "delay": null
     },
     {
-     "flight": "VJ632",
+     "flight": "VN7346",
+     "airline": "VN",
+     "to": "CXR",
+     "dep_time": "2026-12-29 19:50",
+     "arr_time": "2026-12-29 21:05",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "VJ166",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 19:45",
+     "arr_time": "2026-12-29 21:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CX764",
+     "airline": "CX",
+     "to": "HKG",
+     "dep_time": "2026-12-29 19:45",
+     "arr_time": "2026-12-29 23:25",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "VJ1803",
+     "airline": "VJ",
+     "to": "HYD",
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 22:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ628",
      "airline": "VJ",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-28 21:30",
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 21:00",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VJ156",
-     "airline": "VJ",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-28 22:20",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "TG557",
-     "airline": "TG",
-     "to": "BKK",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-28 21:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SQ5357",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 19:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "EY7312",
-     "airline": "EY",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 19:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VN3637",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VA5493",
-     "airline": "VA",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "NZ3463",
-     "airline": "NZ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "LH7221",
-     "airline": "LH",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "AI8255",
-     "airline": "AI",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VN3502",
-     "airline": "VN",
-     "to": "CAN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 20:00",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "3U7050",
-     "airline": "3U",
-     "to": "CAN",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 20:00",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "K63216",
-     "airline": "K6",
-     "to": "HAN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "H17259",
-     "airline": "H1",
-     "to": "PKX",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 22:00",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "QV4630",
-     "airline": "QV",
-     "to": "DAD",
-     "dep_time": "2026-12-28 19:10",
-     "arr_time": "2026-12-28 20:30",
-     "status": "cancelled",
-     "delay": null
-    },
-    {
-     "flight": "VN3851",
-     "airline": "VN",
-     "to": "KTI",
-     "dep_time": "2026-12-28 19:10",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "K63142",
-     "airline": "K6",
-     "to": "DAD",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "PR3355",
-     "airline": "PR",
-     "to": "DAD",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "CI8972",
-     "airline": "CI",
-     "to": "DAD",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "W24144",
-     "airline": "W2",
-     "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "A12144",
-     "airline": "A1",
-     "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "H14059",
-     "airline": "H1",
-     "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 21:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "H14391",
-     "airline": "H1",
-     "to": "DEL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:50",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "W24895",
-     "airline": "W2",
-     "to": "DEL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:50",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "A12895",
-     "airline": "A1",
-     "to": "DEL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:50",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "UL2937",
-     "airline": "UL",
-     "to": "KUL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:00",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "QR5387",
+     "flight": "QR971",
      "airline": "QR",
-     "to": "KUL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:00",
+     "to": "DOH",
+     "dep_time": "2026-12-29 19:40",
+     "arr_time": "2026-12-29 23:40",
      "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "KL4100",
-     "airline": "KL",
-     "to": "KUL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:00",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "FY7455",
-     "airline": "FY",
-     "to": "KUL",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 22:00",
-     "status": "scheduled",
-     "delay": 0
+     "delay": 10
     }
    ],
    "errors": {}
@@ -1379,236 +1379,254 @@
    },
    "airlabs": [
     {
-     "flight": "FD641",
-     "airline": "FD",
-     "to": "DMK",
-     "dep_time": "2026-12-28 12:20",
-     "arr_time": "2026-12-28 14:15",
-     "status": "active",
-     "delay": 24
-    },
-    {
-     "flight": "QP626",
-     "airline": "QP",
-     "to": "BOM",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 17:50",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "9G1227",
-     "airline": "9G",
-     "to": "PQC",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:05",
-     "status": "active",
-     "delay": 2
-    },
-    {
-     "flight": "TK9341",
-     "airline": "TK",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "NZ3459",
-     "airline": "NZ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "AF3302",
-     "airline": "AF",
-     "to": "DLI",
-     "dep_time": "2026-12-28 12:55",
-     "arr_time": "2026-12-28 14:50",
-     "status": "active",
-     "delay": 9
-    },
-    {
-     "flight": "ET1335",
-     "airline": "ET",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "SQ191",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "AI8157",
-     "airline": "AI",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "VA5491",
-     "airline": "VA",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "VN1575",
-     "airline": "VN",
-     "to": "DLI",
-     "dep_time": "2026-12-28 12:55",
-     "arr_time": "2026-12-28 14:50",
-     "status": "active",
-     "delay": 9
-    },
-    {
-     "flight": "VN3681",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 17:20",
-     "status": "active",
-     "delay": 19
-    },
-    {
-     "flight": "VN171",
-     "airline": "VN",
-     "to": "DAD",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 14:10",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "CI8861",
-     "airline": "CI",
-     "to": "DAD",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 14:10",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "K63171",
-     "airline": "K6",
-     "to": "DAD",
-     "dep_time": "2026-12-28 12:45",
-     "arr_time": "2026-12-28 14:10",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "VJ946",
+     "flight": "VJ139",
      "airline": "VJ",
-     "to": "KHH",
-     "dep_time": "2026-12-28 11:45",
-     "arr_time": "2026-12-28 15:15",
+     "to": "SGN",
+     "dep_time": "2026-12-29 11:15",
+     "arr_time": "2026-12-29 13:25",
      "status": "active",
      "delay": null
     },
     {
-     "flight": "WY5624",
-     "airline": "WY",
-     "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
-     "status": "active",
-     "delay": 13
-    },
-    {
-     "flight": "6E3774",
-     "airline": "6E",
-     "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
-     "status": "active",
-     "delay": 13
+     "flight": "VU1213",
+     "airline": "VU",
+     "to": "BMV",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 14:30",
+     "status": "landed",
+     "delay": 20
     },
     {
      "flight": "KL3967",
      "airline": "KL",
      "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
      "status": "active",
-     "delay": 13
-    },
-    {
-     "flight": "MH753",
-     "airline": "MH",
-     "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
-     "status": "active",
-     "delay": 13
-    },
-    {
-     "flight": "QR5449",
-     "airline": "QR",
-     "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
-     "status": "active",
-     "delay": 13
-    },
-    {
-     "flight": "UL2939",
-     "airline": "UL",
-     "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
-     "status": "active",
-     "delay": 13
+     "delay": 2
     },
     {
      "flight": "FY7457",
      "airline": "FY",
      "to": "KUL",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 17:40",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
      "status": "active",
-     "delay": 13
+     "delay": 2
+    },
+    {
+     "flight": "QR5449",
+     "airline": "QR",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "MH753",
+     "airline": "MH",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "WY5624",
+     "airline": "WY",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "6E3774",
+     "airline": "6E",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "UL2939",
+     "airline": "UL",
+     "to": "KUL",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 17:40",
+     "status": "active",
+     "delay": 2
+    },
+    {
+     "flight": "EY5620",
+     "airline": "EY",
+     "to": "KUL",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 23
+    },
+    {
+     "flight": "OD572",
+     "airline": "OD",
+     "to": "KUL",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 23
+    },
+    {
+     "flight": "VN3584",
+     "airline": "VN",
+     "to": "TPE",
+     "dep_time": "2026-12-29 11:35",
+     "arr_time": "2026-12-29 15:10",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "AF4162",
+     "airline": "AF",
+     "to": "TPE",
+     "dep_time": "2026-12-29 11:35",
+     "arr_time": "2026-12-29 15:10",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "CI792",
+     "airline": "CI",
+     "to": "TPE",
+     "dep_time": "2026-12-29 11:35",
+     "arr_time": "2026-12-29 15:10",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VJ441",
+     "airline": "VJ",
+     "to": "PQC",
+     "dep_time": "2026-12-29 12:25",
+     "arr_time": "2026-12-29 14:30",
+     "status": "active",
+     "delay": 41
+    },
+    {
+     "flight": "HO1318",
+     "airline": "HO",
+     "to": "PVG",
+     "dep_time": "2026-12-29 13:15",
+     "arr_time": "2026-12-29 17:15",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "BR398",
+     "airline": "BR",
+     "to": "TPE",
+     "dep_time": "2026-12-29 12:35",
+     "arr_time": "2026-12-29 16:10",
+     "status": "active",
+     "delay": 35
+    },
+    {
+     "flight": "TK9470",
+     "airline": "TK",
+     "to": "TPE",
+     "dep_time": "2026-12-29 12:35",
+     "arr_time": "2026-12-29 16:10",
+     "status": "active",
+     "delay": 35
     },
     {
      "flight": "VN1559",
      "airline": "VN",
      "to": "CXR",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 15:15",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:00",
      "status": "active",
-     "delay": 1
+     "delay": null
     },
     {
      "flight": "CI8773",
      "airline": "CI",
      "to": "CXR",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 15:15",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:00",
      "status": "active",
-     "delay": 1
+     "delay": null
+    },
+    {
+     "flight": "VJ143",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 13:20",
+     "arr_time": "2026-12-29 15:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "JX716",
+     "airline": "JX",
+     "to": "TPE",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 16:45",
+     "status": "active",
+     "delay": 17
+    },
+    {
+     "flight": "9G1227",
+     "airline": "9G",
+     "to": "PQC",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:05",
+     "status": "active",
+     "delay": 25
+    },
+    {
+     "flight": "ZH2000",
+     "airline": "ZH",
+     "to": "PEK",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 18:15",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "CA742",
+     "airline": "CA",
+     "to": "PEK",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 18:15",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VN506",
+     "airline": "VN",
+     "to": "CAN",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": 51
+    },
+    {
+     "flight": "CZ7951",
+     "airline": "CZ",
+     "to": "CAN",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": 51
     },
     {
      "flight": "CI8813",
      "airline": "CI",
      "to": "SGN",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:15",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:15",
      "status": "active",
      "delay": null
     },
@@ -1616,143 +1634,44 @@
      "flight": "VN213",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 15:15",
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 15:15",
      "status": "active",
      "delay": null
-    },
-    {
-     "flight": "HO1318",
-     "airline": "HO",
-     "to": "PVG",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 17:15",
-     "status": "active",
-     "delay": 4
-    },
-    {
-     "flight": "VJ143",
-     "airline": "VJ",
-     "to": "SGN",
-     "dep_time": "2026-12-28 13:20",
-     "arr_time": "2026-12-28 15:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ401",
-     "airline": "VJ",
-     "to": "DLI",
-     "dep_time": "2026-12-28 11:30",
-     "arr_time": "2026-12-28 13:20",
-     "status": "active",
-     "delay": 113
-    },
-    {
-     "flight": "CA742",
-     "airline": "CA",
-     "to": "PEK",
-     "dep_time": "2026-12-28 13:30",
-     "arr_time": "2026-12-28 18:15",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VJ151",
-     "airline": "VJ",
-     "to": "SGN",
-     "dep_time": "2026-12-28 09:40",
-     "arr_time": "2026-12-28 11:50",
-     "status": "active",
-     "delay": 230
-    },
-    {
-     "flight": "ZH2000",
-     "airline": "ZH",
-     "to": "PEK",
-     "dep_time": "2026-12-28 13:30",
-     "arr_time": "2026-12-28 18:15",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VJ948",
-     "airline": "VJ",
-     "to": "RMQ",
-     "dep_time": "2026-12-28 13:30",
-     "arr_time": "2026-12-28 17:00",
-     "status": "active",
-     "delay": 4
-    },
-    {
-     "flight": "VJ1781",
-     "airline": "VJ",
-     "to": "CXR",
-     "dep_time": "2026-12-28 13:35",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": 1
     },
     {
      "flight": "MF9021",
      "airline": "MF",
      "to": "CAN",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 15:25",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 15:25",
      "status": "active",
-     "delay": 40
+     "delay": 51
     },
     {
-     "flight": "CZ7951",
-     "airline": "CZ",
-     "to": "CAN",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": 40
-    },
-    {
-     "flight": "VN506",
+     "flight": "VN171",
      "airline": "VN",
-     "to": "CAN",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
-     "delay": 40
-    },
-    {
-     "flight": "VJ523",
-     "airline": "VJ",
      "to": "DAD",
-     "dep_time": "2026-12-28 13:35",
-     "arr_time": "2026-12-28 14:55",
-     "status": "active",
-     "delay": 3
+     "dep_time": "2026-12-29 13:15",
+     "arr_time": "2026-12-29 14:40",
+     "status": "landed",
+     "delay": null
     },
     {
-     "flight": "KE446",
-     "airline": "KE",
-     "to": "ICN",
-     "dep_time": "2026-12-28 13:30",
-     "arr_time": "2026-12-28 19:35",
-     "status": "active",
-     "delay": 22
-    },
-    {
-     "flight": "9G925",
-     "airline": "9G",
+     "flight": "CI8861",
+     "airline": "CI",
      "to": "DAD",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 15:15",
-     "status": "active",
-     "delay": 1
+     "dep_time": "2026-12-29 13:15",
+     "arr_time": "2026-12-29 14:40",
+     "status": "landed",
+     "delay": null
     },
     {
      "flight": "CA7982",
      "airline": "CA",
      "to": "CAN",
-     "dep_time": "2026-12-28 13:45",
-     "arr_time": "2026-12-28 16:30",
+     "dep_time": "2026-12-29 13:45",
+     "arr_time": "2026-12-29 16:30",
      "status": "active",
      "delay": null
     },
@@ -1760,170 +1679,170 @@
      "flight": "ZH122",
      "airline": "ZH",
      "to": "CAN",
-     "dep_time": "2026-12-28 13:45",
-     "arr_time": "2026-12-28 16:30",
+     "dep_time": "2026-12-29 13:45",
+     "arr_time": "2026-12-29 16:30",
      "status": "active",
      "delay": null
     },
     {
-     "flight": "VN1804",
-     "airline": "VN",
-     "to": "DIN",
-     "dep_time": "2026-12-28 13:55",
-     "arr_time": "2026-12-28 14:55",
+     "flight": "9G925",
+     "airline": "9G",
+     "to": "DAD",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 15:15",
      "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VJ948",
+     "airline": "VJ",
+     "to": "RMQ",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 17:00",
+     "status": "active",
+     "delay": 28
+    },
+    {
+     "flight": "VN253",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 14:00",
+     "arr_time": "2026-12-29 16:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ527",
+     "airline": "VJ",
+     "to": "DAD",
+     "dep_time": "2026-12-29 09:45",
+     "arr_time": "2026-12-29 11:05",
+     "status": "active",
+     "delay": 256
+    },
+    {
+     "flight": "VJ569",
+     "airline": "VJ",
+     "to": "HUI",
+     "dep_time": "2026-12-29 14:10",
+     "arr_time": "2026-12-29 15:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ1781",
+     "airline": "VJ",
+     "to": "CXR",
+     "dep_time": "2026-12-29 13:35",
+     "arr_time": "2026-12-29 15:25",
+     "status": "active",
+     "delay": 36
+    },
+    {
+     "flight": "AF3306",
+     "airline": "AF",
+     "to": "DAD",
+     "dep_time": "2026-12-29 14:20",
+     "arr_time": "2026-12-29 15:45",
+     "status": "scheduled",
      "delay": null
     },
     {
      "flight": "VJ1948",
      "airline": "VJ",
      "to": "KHH",
-     "dep_time": "2026-12-28 14:20",
-     "arr_time": "2026-12-28 17:50",
+     "dep_time": "2026-12-29 14:20",
+     "arr_time": "2026-12-29 17:50",
      "status": "scheduled",
      "delay": null
+    },
+    {
+     "flight": "VN165",
+     "airline": "VN",
+     "to": "DAD",
+     "dep_time": "2026-12-29 14:20",
+     "arr_time": "2026-12-29 15:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN227",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 12:30",
+     "arr_time": "2026-12-29 14:45",
+     "status": "active",
+     "delay": 20
+    },
+    {
+     "flight": "KE446",
+     "airline": "KE",
+     "to": "ICN",
+     "dep_time": "2026-12-29 13:30",
+     "arr_time": "2026-12-29 19:35",
+     "status": "active",
+     "delay": 51
+    },
+    {
+     "flight": "PR594",
+     "airline": "PR",
+     "to": "MNL",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 18:40",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "QR6671",
+     "airline": "QR",
+     "to": "MNL",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 18:40",
+     "status": "active",
+     "delay": null
+    },
+    {
+     "flight": "VJ523",
+     "airline": "VJ",
+     "to": "DAD",
+     "dep_time": "2026-12-29 13:35",
+     "arr_time": "2026-12-29 14:55",
+     "status": "active",
+     "delay": 47
+    },
+    {
+     "flight": "VJ401",
+     "airline": "VJ",
+     "to": "DLI",
+     "dep_time": "2026-12-29 11:30",
+     "arr_time": "2026-12-29 13:20",
+     "status": "active",
+     "delay": 174
     },
     {
      "flight": "VJ942",
      "airline": "VJ",
      "to": "TPE",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 18:00",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 18:00",
      "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3042",
-     "airline": "VN",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 17:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "CZ8084",
-     "airline": "CZ",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 17:25",
-     "status": "active",
-     "delay": null
-    },
-    {
-     "flight": "VJ569",
-     "airline": "VJ",
-     "to": "HUI",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 15:25",
-     "status": "active",
      "delay": null
     },
     {
      "flight": "9G845",
      "airline": "9G",
      "to": "SGN",
-     "dep_time": "2026-12-28 14:30",
-     "arr_time": "2026-12-28 16:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN253",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 14:00",
-     "arr_time": "2026-12-28 16:15",
+     "dep_time": "2026-12-29 14:30",
+     "arr_time": "2026-12-29 16:40",
      "status": "active",
-     "delay": null
+     "delay": 1
     },
     {
-     "flight": "AF4135",
-     "airline": "AF",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:50",
-     "arr_time": "2026-12-28 19:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SV6031",
-     "airline": "SV",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:50",
-     "arr_time": "2026-12-28 19:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN681",
-     "airline": "VN",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:50",
-     "arr_time": "2026-12-28 19:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "CA7914",
-     "airline": "CA",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:55",
-     "arr_time": "2026-12-28 17:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "ZH104",
-     "airline": "ZH",
-     "to": "SZX",
-     "dep_time": "2026-12-28 14:55",
-     "arr_time": "2026-12-28 17:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN215",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:00",
-     "arr_time": "2026-12-28 17:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ131",
+     "flight": "VJ129",
      "airline": "VJ",
      "to": "SGN",
-     "dep_time": "2026-12-28 15:00",
-     "arr_time": "2026-12-28 17:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ511",
-     "airline": "VJ",
-     "to": "DAD",
-     "dep_time": "2026-12-28 15:05",
-     "arr_time": "2026-12-28 16:25",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN6011",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:05",
-     "arr_time": "2026-12-28 17:20",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "BL6011",
-     "airline": "BL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:05",
-     "arr_time": "2026-12-28 17:20",
+     "dep_time": "2026-12-29 14:40",
+     "arr_time": "2026-12-29 16:50",
      "status": "scheduled",
      "delay": null
     },
@@ -1931,62 +1850,44 @@
      "flight": "VN175",
      "airline": "VN",
      "to": "DAD",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 16:35",
+     "dep_time": "2026-12-29 14:40",
+     "arr_time": "2026-12-29 16:05",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN3552",
+     "flight": "VJ159",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 14:40",
+     "arr_time": "2026-12-29 16:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3042",
      "airline": "VN",
-     "to": "PVG",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 19:10",
-     "status": "scheduled",
-     "delay": null
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:40",
+     "arr_time": "2026-12-29 17:25",
+     "status": "active",
+     "delay": 1
     },
     {
-     "flight": "MU6012",
-     "airline": "MU",
-     "to": "PVG",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 19:10",
-     "status": "scheduled",
-     "delay": null
+     "flight": "CZ8084",
+     "airline": "CZ",
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:40",
+     "arr_time": "2026-12-29 17:25",
+     "status": "active",
+     "delay": 1
     },
     {
-     "flight": "K63837",
-     "airline": "K6",
-     "to": "SAI",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN837",
+     "flight": "VN681",
      "airline": "VN",
-     "to": "SAI",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "AF3320",
-     "airline": "AF",
-     "to": "SAI",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "NH9738",
-     "airline": "NH",
-     "to": "SAI",
-     "dep_time": "2026-12-28 15:15",
-     "arr_time": "2026-12-28 16:55",
+     "to": "KUL",
+     "dep_time": "2026-12-29 14:50",
+     "arr_time": "2026-12-29 19:10",
      "status": "scheduled",
      "delay": null
     },
@@ -1994,17 +1895,152 @@
      "flight": "AK513",
      "airline": "AK",
      "to": "KUL",
-     "dep_time": "2026-12-28 14:50",
-     "arr_time": "2026-12-28 19:15",
+     "dep_time": "2026-12-29 14:50",
+     "arr_time": "2026-12-29 19:15",
      "status": "scheduled",
-     "delay": 27
+     "delay": null
     },
     {
-     "flight": "FD871",
-     "airline": "FD",
-     "to": "CNX",
-     "dep_time": "2026-12-28 15:20",
-     "arr_time": "2026-12-28 17:00",
+     "flight": "VN1804",
+     "airline": "VN",
+     "to": "DIN",
+     "dep_time": "2026-12-29 14:50",
+     "arr_time": "2026-12-29 15:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "SV6031",
+     "airline": "SV",
+     "to": "KUL",
+     "dep_time": "2026-12-29 14:50",
+     "arr_time": "2026-12-29 19:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AF4135",
+     "airline": "AF",
+     "to": "KUL",
+     "dep_time": "2026-12-29 14:50",
+     "arr_time": "2026-12-29 19:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "ZH104",
+     "airline": "ZH",
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:55",
+     "arr_time": "2026-12-29 17:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CA7914",
+     "airline": "CA",
+     "to": "SZX",
+     "dep_time": "2026-12-29 14:55",
+     "arr_time": "2026-12-29 17:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN215",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ131",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 17:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "BL6011",
+     "airline": "BL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:05",
+     "arr_time": "2026-12-29 17:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ511",
+     "airline": "VJ",
+     "to": "DAD",
+     "dep_time": "2026-12-29 15:05",
+     "arr_time": "2026-12-29 16:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN6011",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:05",
+     "arr_time": "2026-12-29 17:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "MU6012",
+     "airline": "MU",
+     "to": "PVG",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 19:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3552",
+     "airline": "VN",
+     "to": "PVG",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 19:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AF3320",
+     "airline": "AF",
+     "to": "SAI",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "NH9738",
+     "airline": "NH",
+     "to": "SAI",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "K63837",
+     "airline": "K6",
+     "to": "SAI",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN837",
+     "airline": "VN",
+     "to": "SAI",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:55",
      "status": "scheduled",
      "delay": null
     },
@@ -2012,8 +2048,26 @@
      "flight": "9G1233",
      "airline": "9G",
      "to": "PQC",
-     "dep_time": "2026-12-28 15:25",
-     "arr_time": "2026-12-28 17:30",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 17:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "FD871",
+     "airline": "FD",
+     "to": "CNX",
+     "dep_time": "2026-12-29 15:20",
+     "arr_time": "2026-12-29 17:00",
+     "status": "scheduled",
+     "delay": 7
+    },
+    {
+     "flight": "VN249",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:30",
+     "arr_time": "2026-12-29 17:45",
      "status": "scheduled",
      "delay": null
     },
@@ -2021,44 +2075,8 @@
      "flight": "GA9943",
      "airline": "GA",
      "to": "SGN",
-     "dep_time": "2026-12-28 15:30",
-     "arr_time": "2026-12-28 17:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN249",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:30",
-     "arr_time": "2026-12-28 17:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "9G853",
-     "airline": "9G",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:40",
-     "arr_time": "2026-12-28 17:50",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "9G855",
-     "airline": "9G",
-     "to": "SGN",
-     "dep_time": "2026-12-28 15:40",
-     "arr_time": "2026-12-28 17:50",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "MF860",
-     "airline": "MF",
-     "to": "XMN",
-     "dep_time": "2026-12-28 15:40",
-     "arr_time": "2026-12-28 18:40",
+     "dep_time": "2026-12-29 15:30",
+     "arr_time": "2026-12-29 17:45",
      "status": "scheduled",
      "delay": null
     },
@@ -2066,152 +2084,17 @@
      "flight": "VN3532",
      "airline": "VN",
      "to": "XMN",
-     "dep_time": "2026-12-28 15:40",
-     "arr_time": "2026-12-28 18:40",
+     "dep_time": "2026-12-29 15:40",
+     "arr_time": "2026-12-29 18:40",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "PG4286",
-     "airline": "PG",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 17:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "KQ5303",
-     "airline": "KQ",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 17:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "3U7086",
-     "airline": "3U",
-     "to": "CAN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3526",
-     "airline": "VN",
-     "to": "CAN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN619",
-     "airline": "VN",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 17:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "KL3087",
-     "airline": "KL",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 17:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "LY8244",
-     "airline": "LY",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 17:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "CZ8316",
-     "airline": "CZ",
-     "to": "CAN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 18:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ903",
-     "airline": "VJ",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:50",
-     "arr_time": "2026-12-28 17:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SQ195",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN273",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3516",
-     "airline": "VN",
-     "to": "KMG",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "NZ3235",
-     "airline": "NZ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3305",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "LH7205",
-     "airline": "LH",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63273",
-     "airline": "K6",
-     "to": "SGN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:15",
+     "flight": "MF860",
+     "airline": "MF",
+     "to": "XMN",
+     "dep_time": "2026-12-29 15:40",
+     "arr_time": "2026-12-29 18:40",
      "status": "scheduled",
      "delay": null
     },
@@ -2219,8 +2102,170 @@
      "flight": "MU9606",
      "airline": "MU",
      "to": "KMG",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:30",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN619",
+     "airline": "VN",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "PG4286",
+     "airline": "PG",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CZ8316",
+     "airline": "CZ",
+     "to": "CAN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "KL3087",
+     "airline": "KL",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "3U7086",
+     "airline": "3U",
+     "to": "CAN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "KQ5303",
+     "airline": "KQ",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ771",
+     "airline": "VJ",
+     "to": "CXR",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "LY8244",
+     "airline": "LY",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3526",
+     "airline": "VN",
+     "to": "CAN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3516",
+     "airline": "VN",
+     "to": "KMG",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ903",
+     "airline": "VJ",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:50",
+     "arr_time": "2026-12-29 17:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "K63273",
+     "airline": "K6",
+     "to": "SGN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 18:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "NZ3235",
+     "airline": "NZ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "LH7205",
+     "airline": "LH",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "TK9362",
+     "airline": "TK",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN177",
+     "airline": "VN",
+     "to": "DAD",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 17:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3305",
+     "airline": "VN",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN273",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 18:15",
      "status": "scheduled",
      "delay": null
     },
@@ -2228,100 +2273,55 @@
      "flight": "VJ445",
      "airline": "VJ",
      "to": "PQC",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "TK9362",
-     "airline": "TK",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "PR3359",
-     "airline": "PR",
-     "to": "DAD",
-     "dep_time": "2026-12-28 16:05",
-     "arr_time": "2026-12-28 17:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN179",
-     "airline": "VN",
-     "to": "DAD",
-     "dep_time": "2026-12-28 16:05",
-     "arr_time": "2026-12-28 17:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63179",
-     "airline": "K6",
-     "to": "DAD",
-     "dep_time": "2026-12-28 16:05",
-     "arr_time": "2026-12-28 17:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "CI9069",
-     "airline": "CI",
-     "to": "DAD",
-     "dep_time": "2026-12-28 16:05",
-     "arr_time": "2026-12-28 17:30",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 18:05",
      "status": "scheduled",
      "delay": null
     }
    ],
    "aviationstack": [
     {
-     "flight": "A12147",
-     "airline": "A1",
+     "flight": "W16139",
+     "airline": "W1",
      "to": "SGN",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:40",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "JL5756",
-     "airline": "JL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:40",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "K63923",
-     "airline": "K6",
-     "to": "KTI",
-     "dep_time": "2026-12-28 17:15",
-     "arr_time": "2026-12-28 19:05",
+     "dep_time": "2026-12-29 16:40",
+     "arr_time": "2026-12-29 18:50",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "5Y3502",
-     "airline": "5Y",
-     "to": "NGO",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-29 03:20",
+     "flight": "W16092",
+     "airline": "W1",
+     "to": "ICN",
+     "dep_time": "2026-12-29 16:35",
+     "arr_time": "2026-12-29 22:45",
      "status": "scheduled",
-     "delay": null
+     "delay": 10
+    },
+    {
+     "flight": "EY7304",
+     "airline": "EY",
+     "to": "KHH",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 21:40",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "CI9586",
+     "airline": "CI",
+     "to": "KHH",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 21:40",
+     "status": "scheduled",
+     "delay": 10
     },
     {
      "flight": "VN6023",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:15",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-30 01:30",
      "status": "scheduled",
      "delay": null
     },
@@ -2329,17 +2329,8 @@
      "flight": "VN221",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "GX8972",
-     "airline": "GX",
-     "to": "NNG",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:10",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-29 23:15",
      "status": "scheduled",
      "delay": null
     },
@@ -2347,17 +2338,8 @@
      "flight": "AK519",
      "airline": "AK",
      "to": "KUL",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-29 01:20",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "9G881",
-     "airline": "9G",
-     "to": "SGN",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:10",
+     "dep_time": "2026-12-29 21:00",
+     "arr_time": "2026-12-30 01:20",
      "status": "scheduled",
      "delay": null
     },
@@ -2365,17 +2347,8 @@
      "flight": "VJ505",
      "airline": "VJ",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:50",
-     "arr_time": "2026-12-28 22:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ155",
-     "airline": "VJ",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:50",
-     "arr_time": "2026-12-28 23:00",
+     "dep_time": "2026-12-29 20:50",
+     "arr_time": "2026-12-29 22:10",
      "status": "scheduled",
      "delay": null
     },
@@ -2383,26 +2356,26 @@
      "flight": "AK645",
      "airline": "AK",
      "to": "DMK",
-     "dep_time": "2026-12-28 20:50",
-     "arr_time": "2026-12-28 22:40",
+     "dep_time": "2026-12-29 20:50",
+     "arr_time": "2026-12-29 22:40",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN265",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 22:45",
+     "flight": "MU868",
+     "airline": "MU",
+     "to": "XIY",
+     "dep_time": "2026-12-29 20:40",
+     "arr_time": "2026-12-30 00:35",
      "status": "scheduled",
-     "delay": null
+     "delay": 0
     },
     {
      "flight": "VN195",
      "airline": "VN",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 21:55",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 21:55",
      "status": "scheduled",
      "delay": null
     },
@@ -2410,17 +2383,17 @@
      "flight": "VJ133",
      "airline": "VJ",
      "to": "SGN",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 22:40",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 22:40",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN7541",
-     "airline": "VN",
-     "to": "HUI",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 21:50",
+     "flight": "RH318",
+     "airline": "RH",
+     "to": "HKG",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 23:30",
      "status": "scheduled",
      "delay": null
     },
@@ -2428,17 +2401,8 @@
      "flight": "9G941",
      "airline": "9G",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:30",
-     "arr_time": "2026-12-28 21:50",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ153",
-     "airline": "VJ",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:25",
-     "arr_time": "2026-12-28 22:35",
+     "dep_time": "2026-12-29 20:30",
+     "arr_time": "2026-12-29 21:50",
      "status": "scheduled",
      "delay": null
     },
@@ -2446,8 +2410,8 @@
      "flight": "VJ521",
      "airline": "VJ",
      "to": "DAD",
-     "dep_time": "2026-12-28 20:25",
-     "arr_time": "2026-12-28 21:45",
+     "dep_time": "2026-12-29 20:25",
+     "arr_time": "2026-12-29 21:45",
      "status": "scheduled",
      "delay": null
     },
@@ -2455,26 +2419,26 @@
      "flight": "TG565",
      "airline": "TG",
      "to": "BKK",
-     "dep_time": "2026-12-28 20:25",
-     "arr_time": "2026-12-28 22:15",
+     "dep_time": "2026-12-29 20:25",
+     "arr_time": "2026-12-29 22:15",
      "status": "scheduled",
      "delay": null
-    },
-    {
-     "flight": "CZ8360",
-     "airline": "CZ",
-     "to": "CSX",
-     "dep_time": "2026-12-28 20:20",
-     "arr_time": "2026-12-28 23:30",
-     "status": "scheduled",
-     "delay": 0
     },
     {
      "flight": "NX949",
      "airline": "NX",
      "to": "MFM",
-     "dep_time": "2026-12-28 20:20",
-     "arr_time": "2026-12-28 22:55",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 22:55",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "CZ8360",
+     "airline": "CZ",
+     "to": "CSX",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 23:30",
      "status": "scheduled",
      "delay": null
     },
@@ -2482,8 +2446,8 @@
      "flight": "VU105",
      "airline": "VU",
      "to": "SGN",
-     "dep_time": "2026-12-28 20:15",
-     "arr_time": "2026-12-28 22:25",
+     "dep_time": "2026-12-29 20:15",
+     "arr_time": "2026-12-29 22:25",
      "status": "scheduled",
      "delay": null
     },
@@ -2491,134 +2455,17 @@
      "flight": "EY431",
      "airline": "EY",
      "to": "AUH",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-29 00:40",
+     "dep_time": "2026-12-29 20:10",
+     "arr_time": "2026-12-30 00:40",
      "status": "scheduled",
      "delay": 14
-    },
-    {
-     "flight": "VN7195",
-     "airline": "VN",
-     "to": "DAD",
-     "dep_time": "2026-12-28 20:10",
-     "arr_time": "2026-12-28 21:35",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63217",
-     "airline": "K6",
-     "to": "SGN",
-     "dep_time": "2026-12-28 17:00",
-     "arr_time": "2026-12-28 19:15",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "H13247",
-     "airline": "H1",
-     "to": "DLI",
-     "dep_time": "2026-12-28 18:25",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "W24409",
-     "airline": "W2",
-     "to": "DLI",
-     "dep_time": "2026-12-28 18:25",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "A12409",
-     "airline": "A1",
-     "to": "DLI",
-     "dep_time": "2026-12-28 18:25",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "VN3586",
-     "airline": "VN",
-     "to": "TPE",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 21:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "EY7304",
-     "airline": "EY",
-     "to": "KHH",
-     "dep_time": "2026-12-28 18:20",
-     "arr_time": "2026-12-28 21:40",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "CI9586",
-     "airline": "CI",
-     "to": "KHH",
-     "dep_time": "2026-12-28 18:20",
-     "arr_time": "2026-12-28 21:40",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "W16092",
-     "airline": "W1",
-     "to": "ICN",
-     "dep_time": "2026-12-28 16:35",
-     "arr_time": "2026-12-28 22:45",
-     "status": "scheduled",
-     "delay": 0
     },
     {
      "flight": "VN3546",
      "airline": "VN",
      "to": "SZX",
-     "dep_time": "2026-12-28 16:10",
-     "arr_time": "2026-12-28 19:00",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "VN3305",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "TK9362",
-     "airline": "TK",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "NZ3235",
-     "airline": "NZ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "LH7205",
-     "airline": "LH",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 20:45",
+     "dep_time": "2026-12-29 16:10",
+     "arr_time": "2026-12-29 19:00",
      "status": "scheduled",
      "delay": 0
     },
@@ -2626,107 +2473,260 @@
      "flight": "K63273",
      "airline": "K6",
      "to": "SGN",
-     "dep_time": "2026-12-28 16:00",
-     "arr_time": "2026-12-28 18:15",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "H14331",
-     "airline": "H1",
-     "to": "VCA",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:50",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 18:15",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "W24461",
+     "flight": "VN3305",
+     "airline": "VN",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "TK9362",
+     "airline": "TK",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "NZ3235",
+     "airline": "NZ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "LH7205",
+     "airline": "LH",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:00",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "W24903",
      "airline": "W2",
-     "to": "VCA",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:50",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:50",
+     "arr_time": "2026-12-29 17:40",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "A12461",
+     "flight": "H14472",
+     "airline": "H1",
+     "to": "DLI",
+     "dep_time": "2026-12-29 19:10",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "W24407",
+     "airline": "W2",
+     "to": "DLI",
+     "dep_time": "2026-12-29 19:10",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "A12407",
      "airline": "A1",
-     "to": "VCA",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:50",
+     "to": "DLI",
+     "dep_time": "2026-12-29 19:10",
+     "arr_time": "2026-12-29 21:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "H13247",
+     "airline": "H1",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:25",
+     "arr_time": "2026-12-29 20:15",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "CI9122",
+     "flight": "W24409",
+     "airline": "W2",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:25",
+     "arr_time": "2026-12-29 20:15",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "A12409",
+     "airline": "A1",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:25",
+     "arr_time": "2026-12-29 20:15",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "CI8785",
      "airline": "CI",
-     "to": "TPE",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 21:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "H13210",
-     "airline": "H1",
-     "to": "PQC",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:45",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "W24443",
-     "airline": "W2",
-     "to": "PQC",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:45",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "A12443",
-     "airline": "A1",
-     "to": "PQC",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 19:45",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "W16032",
-     "airline": "W1",
-     "to": "PQC",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:35",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "VJ1779",
-     "airline": "VJ",
      "to": "CXR",
-     "dep_time": "2026-12-28 20:05",
-     "arr_time": "2026-12-28 21:55",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
-     "delay": null
+     "delay": 10
+    },
+    {
+     "flight": "H14518",
+     "airline": "H1",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "W24513",
+     "airline": "W2",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "A12513",
+     "airline": "A1",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "QV4513",
+     "airline": "QV",
+     "to": "DAD",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "A12903",
+     "airline": "A1",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:50",
+     "arr_time": "2026-12-29 17:40",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "H15163",
+     "airline": "H1",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:50",
+     "arr_time": "2026-12-29 17:40",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "VN3516",
+     "airline": "VN",
+     "to": "KMG",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:15",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "VN3526",
+     "airline": "VN",
+     "to": "CAN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:35",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "3U7086",
+     "airline": "3U",
+     "to": "CAN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 18:35",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "PG4286",
+     "airline": "PG",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "K63619",
+     "airline": "K6",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "KL3087",
+     "airline": "KL",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 17:55",
+     "status": "scheduled",
+     "delay": 10
     },
     {
      "flight": "VN9005",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 20:00",
-     "arr_time": "2026-12-28 22:00",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 22:00",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN1563",
+     "flight": "VU113",
+     "airline": "VU",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 22:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN263",
      "airline": "VN",
-     "to": "CXR",
-     "dep_time": "2026-12-28 20:00",
-     "arr_time": "2026-12-28 22:00",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 22:15",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN1549",
+     "airline": "VN",
+     "to": "HUI",
+     "dep_time": "2026-12-29 20:00",
+     "arr_time": "2026-12-29 21:20",
      "status": "scheduled",
      "delay": null
     }
@@ -2745,200 +2745,218 @@
    },
    "airlabs": [
     {
-     "flight": "VU8567",
-     "airline": "VU",
-     "to": "MFM",
-     "dep_time": "2026-12-28 12:50",
-     "arr_time": "2026-12-28 15:20",
-     "status": "landed",
-     "delay": null
-    },
-    {
-     "flight": "BL6035",
-     "airline": "BL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 12:10",
-     "arr_time": "2026-12-28 13:45",
-     "status": "landed",
-     "delay": 43
-    },
-    {
-     "flight": "VN6035",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 12:10",
-     "arr_time": "2026-12-28 13:45",
-     "status": "landed",
-     "delay": 43
-    },
-    {
-     "flight": "FD637",
-     "airline": "FD",
-     "to": "DMK",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 14:25",
-     "status": "active",
-     "delay": 14
-    },
-    {
-     "flight": "VZ961",
-     "airline": "VZ",
-     "to": "BKK",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 15:00",
-     "status": "active",
-     "delay": 10
-    },
-    {
-     "flight": "9G2965",
-     "airline": "9G",
-     "to": "PQC",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 15:00",
-     "status": "active",
-     "delay": 10
-    },
-    {
      "flight": "TK9471",
      "airline": "TK",
      "to": "TPE",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 16:50",
-     "status": "active",
-     "delay": 26
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 16:50",
+     "status": "scheduled",
+     "delay": null
     },
     {
      "flight": "BR384",
      "airline": "BR",
      "to": "TPE",
-     "dep_time": "2026-12-28 13:00",
-     "arr_time": "2026-12-28 16:50",
-     "status": "active",
-     "delay": 26
+     "dep_time": "2026-12-29 13:00",
+     "arr_time": "2026-12-29 16:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VU8567",
+     "airline": "VU",
+     "to": "MFM",
+     "dep_time": "2026-12-29 12:50",
+     "arr_time": "2026-12-29 15:20",
+     "status": "landed",
+     "delay": 15
+    },
+    {
+     "flight": "VN6035",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 12:10",
+     "arr_time": "2026-12-29 13:45",
+     "status": "landed",
+     "delay": 29
+    },
+    {
+     "flight": "BL6035",
+     "airline": "BL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 12:10",
+     "arr_time": "2026-12-29 13:45",
+     "status": "landed",
+     "delay": 29
     },
     {
      "flight": "K63168",
      "airline": "K6",
      "to": "HAN",
-     "dep_time": "2026-12-28 12:35",
-     "arr_time": "2026-12-28 14:00",
-     "status": "active",
-     "delay": 56
-    },
-    {
-     "flight": "CI8858",
-     "airline": "CI",
-     "to": "HAN",
-     "dep_time": "2026-12-28 12:35",
-     "arr_time": "2026-12-28 14:00",
-     "status": "active",
-     "delay": 56
+     "dep_time": "2026-12-29 12:35",
+     "arr_time": "2026-12-29 14:00",
+     "status": "landed",
+     "delay": 41
     },
     {
      "flight": "VN168",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 12:35",
-     "arr_time": "2026-12-28 14:00",
-     "status": "active",
-     "delay": 56
+     "dep_time": "2026-12-29 12:35",
+     "arr_time": "2026-12-29 14:00",
+     "status": "landed",
+     "delay": 41
+    },
+    {
+     "flight": "CI8858",
+     "airline": "CI",
+     "to": "HAN",
+     "dep_time": "2026-12-29 12:35",
+     "arr_time": "2026-12-29 14:00",
+     "status": "landed",
+     "delay": 41
     },
     {
      "flight": "TK7684",
      "airline": "TK",
      "to": "KUL",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 16:55",
      "status": "active",
-     "delay": 27
+     "delay": 16
     },
     {
      "flight": "OD503",
      "airline": "OD",
      "to": "KUL",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 16:55",
      "status": "active",
-     "delay": 27
+     "delay": 16
     },
     {
      "flight": "EY5606",
      "airline": "EY",
      "to": "KUL",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 16:55",
      "status": "active",
-     "delay": 27
+     "delay": 16
     },
     {
-     "flight": "VN1441",
+     "flight": "VN1911",
      "airline": "VN",
-     "to": "VCA",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 14:50",
-     "status": "active",
-     "delay": 23
+     "to": "BMV",
+     "dep_time": "2026-12-29 13:20",
+     "arr_time": "2026-12-29 14:25",
+     "status": "landed",
+     "delay": 4
     },
     {
-     "flight": "VN170",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 14:40",
+     "flight": "VZ961",
+     "airline": "VZ",
+     "to": "BKK",
+     "dep_time": "2026-12-29 13:15",
+     "arr_time": "2026-12-29 15:00",
      "status": "active",
-     "delay": 28
+     "delay": 12
     },
     {
-     "flight": "CI8860",
-     "airline": "CI",
-     "to": "HAN",
-     "dep_time": "2026-12-28 13:15",
-     "arr_time": "2026-12-28 14:40",
-     "status": "active",
-     "delay": 28
-    },
-    {
-     "flight": "VJ715",
-     "airline": "VJ",
+     "flight": "9G2965",
+     "airline": "9G",
      "to": "PQC",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 14:25",
+     "dep_time": "2026-12-29 13:15",
+     "arr_time": "2026-12-29 15:00",
      "status": "active",
-     "delay": 71
-    },
-    {
-     "flight": "VN127",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 14:40",
-     "status": "active",
-     "delay": 48
-    },
-    {
-     "flight": "CI8787",
-     "airline": "CI",
-     "to": "SGN",
-     "dep_time": "2026-12-28 13:05",
-     "arr_time": "2026-12-28 14:40",
-     "status": "active",
-     "delay": 48
+     "delay": 18
     },
     {
      "flight": "9G924",
      "airline": "9G",
      "to": "HAN",
-     "dep_time": "2026-12-28 13:35",
-     "arr_time": "2026-12-28 14:55",
+     "dep_time": "2026-12-29 13:35",
+     "arr_time": "2026-12-29 14:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CI8787",
+     "airline": "CI",
+     "to": "SGN",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 14:40",
      "status": "active",
-     "delay": 27
+     "delay": 32
+    },
+    {
+     "flight": "VN127",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 13:05",
+     "arr_time": "2026-12-29 14:40",
+     "status": "active",
+     "delay": 32
+    },
+    {
+     "flight": "QR4499",
+     "airline": "QR",
+     "to": "KUL",
+     "dep_time": "2026-12-29 12:20",
+     "arr_time": "2026-12-29 16:20",
+     "status": "active",
+     "delay": 77
+    },
+    {
+     "flight": "UL2971",
+     "airline": "UL",
+     "to": "KUL",
+     "dep_time": "2026-12-29 12:20",
+     "arr_time": "2026-12-29 16:20",
+     "status": "active",
+     "delay": 77
+    },
+    {
+     "flight": "MH747",
+     "airline": "MH",
+     "to": "KUL",
+     "dep_time": "2026-12-29 12:20",
+     "arr_time": "2026-12-29 16:20",
+     "status": "active",
+     "delay": 77
+    },
+    {
+     "flight": "CI8860",
+     "airline": "CI",
+     "to": "HAN",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 15:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN170",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 13:55",
+     "arr_time": "2026-12-29 15:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ641",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 14:10",
+     "arr_time": "2026-12-29 15:35",
+     "status": "scheduled",
+     "delay": null
     },
     {
      "flight": "7C2212",
      "airline": "7C",
      "to": "ICN",
-     "dep_time": "2026-12-28 14:15",
-     "arr_time": "2026-12-28 20:40",
+     "dep_time": "2026-12-29 14:15",
+     "arr_time": "2026-12-29 20:40",
      "status": "active",
      "delay": null
     },
@@ -2946,44 +2964,44 @@
      "flight": "VN129",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 15:45",
+     "dep_time": "2026-12-29 14:10",
+     "arr_time": "2026-12-29 15:45",
      "status": "active",
-     "delay": 3
+     "delay": 8
     },
     {
      "flight": "K63129",
      "airline": "K6",
      "to": "SGN",
-     "dep_time": "2026-12-28 14:10",
-     "arr_time": "2026-12-28 15:45",
+     "dep_time": "2026-12-29 14:10",
+     "arr_time": "2026-12-29 15:45",
      "status": "active",
-     "delay": 3
-    },
-    {
-     "flight": "VJ889",
-     "airline": "VJ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 14:20",
-     "arr_time": "2026-12-28 18:15",
-     "status": "scheduled",
-     "delay": null
+     "delay": 8
     },
     {
      "flight": "VJ724",
      "airline": "VJ",
      "to": "HPH",
-     "dep_time": "2026-12-28 14:20",
-     "arr_time": "2026-12-28 15:40",
+     "dep_time": "2026-12-29 14:20",
+     "arr_time": "2026-12-29 15:40",
      "status": "scheduled",
      "delay": null
+    },
+    {
+     "flight": "VN7127",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 14:05",
+     "arr_time": "2026-12-29 15:40",
+     "status": "active",
+     "delay": 17
     },
     {
      "flight": "JL5758",
      "airline": "JL",
      "to": "SGN",
-     "dep_time": "2026-12-28 14:30",
-     "arr_time": "2026-12-28 15:55",
+     "dep_time": "2026-12-29 14:30",
+     "arr_time": "2026-12-29 15:55",
      "status": "scheduled",
      "delay": null
     },
@@ -2991,8 +3009,8 @@
      "flight": "VJ631",
      "airline": "VJ",
      "to": "SGN",
-     "dep_time": "2026-12-28 14:30",
-     "arr_time": "2026-12-28 15:55",
+     "dep_time": "2026-12-29 14:30",
+     "arr_time": "2026-12-29 15:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3000,98 +3018,35 @@
      "flight": "VN3476",
      "airline": "VN",
      "to": "MNL",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 18:05",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 18:05",
      "status": "active",
-     "delay": 8
+     "delay": 11
     },
     {
      "flight": "PR586",
      "airline": "PR",
      "to": "MNL",
-     "dep_time": "2026-12-28 14:25",
-     "arr_time": "2026-12-28 18:05",
+     "dep_time": "2026-12-29 14:25",
+     "arr_time": "2026-12-29 18:05",
      "status": "active",
-     "delay": 8
+     "delay": 11
     },
     {
-     "flight": "QR4479",
-     "airline": "QR",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 18:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN131",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 16:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "WY5561",
-     "airline": "WY",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 18:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "UL2973",
-     "airline": "UL",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 18:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "MH749",
-     "airline": "MH",
-     "to": "KUL",
-     "dep_time": "2026-12-28 14:40",
-     "arr_time": "2026-12-28 18:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "CI8862",
-     "airline": "CI",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:45",
-     "arr_time": "2026-12-28 16:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63172",
-     "airline": "K6",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:45",
-     "arr_time": "2026-12-28 16:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN172",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 14:45",
-     "arr_time": "2026-12-28 16:10",
-     "status": "scheduled",
-     "delay": null
+     "flight": "VJ889",
+     "airline": "VJ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 14:20",
+     "arr_time": "2026-12-29 18:15",
+     "status": "active",
+     "delay": 23
     },
     {
      "flight": "VN691",
      "airline": "VN",
      "to": "SIN",
-     "dep_time": "2026-12-28 15:00",
-     "arr_time": "2026-12-28 18:45",
+     "dep_time": "2026-12-29 15:00",
+     "arr_time": "2026-12-29 18:45",
      "status": "scheduled",
      "delay": null
     },
@@ -3099,17 +3054,8 @@
      "flight": "EY7301",
      "airline": "EY",
      "to": "BKK",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 17:00",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN627",
-     "airline": "VN",
-     "to": "BKK",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 17:00",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 17:00",
      "status": "scheduled",
      "delay": null
     },
@@ -3117,8 +3063,44 @@
      "flight": "PG4288",
      "airline": "PG",
      "to": "BKK",
-     "dep_time": "2026-12-28 15:10",
-     "arr_time": "2026-12-28 17:00",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 17:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN627",
+     "airline": "VN",
+     "to": "BKK",
+     "dep_time": "2026-12-29 15:10",
+     "arr_time": "2026-12-29 17:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "NX977",
+     "airline": "NX",
+     "to": "MFM",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 18:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN172",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CI8862",
+     "airline": "CI",
+     "to": "HAN",
+     "dep_time": "2026-12-29 15:15",
+     "arr_time": "2026-12-29 16:40",
      "status": "scheduled",
      "delay": null
     },
@@ -3126,8 +3108,8 @@
      "flight": "VU255",
      "airline": "VU",
      "to": "SGN",
-     "dep_time": "2026-12-28 15:20",
-     "arr_time": "2026-12-28 16:55",
+     "dep_time": "2026-12-29 15:20",
+     "arr_time": "2026-12-29 16:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3135,44 +3117,8 @@
      "flight": "VJ524",
      "airline": "VJ",
      "to": "HAN",
-     "dep_time": "2026-12-28 15:25",
-     "arr_time": "2026-12-28 16:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "KE458",
-     "airline": "KE",
-     "to": "ICN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 22:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "DL7810",
-     "airline": "DL",
-     "to": "ICN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 22:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3442",
-     "airline": "VN",
-     "to": "ICN",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 22:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "AK641",
-     "airline": "AK",
-     "to": "KUL",
-     "dep_time": "2026-12-28 15:45",
-     "arr_time": "2026-12-28 19:45",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 16:45",
      "status": "scheduled",
      "delay": null
     },
@@ -3180,8 +3126,53 @@
      "flight": "VN133",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 15:50",
-     "arr_time": "2026-12-28 17:25",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 17:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "K63133",
+     "airline": "K6",
+     "to": "SGN",
+     "dep_time": "2026-12-29 15:25",
+     "arr_time": "2026-12-29 17:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AK641",
+     "airline": "AK",
+     "to": "KUL",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 19:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "KE458",
+     "airline": "KE",
+     "to": "ICN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 22:05",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "DL7810",
+     "airline": "DL",
+     "to": "ICN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 22:05",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3442",
+     "airline": "VN",
+     "to": "ICN",
+     "dep_time": "2026-12-29 15:45",
+     "arr_time": "2026-12-29 22:05",
      "status": "scheduled",
      "delay": null
     },
@@ -3189,26 +3180,8 @@
      "flight": "9G928",
      "airline": "9G",
      "to": "HAN",
-     "dep_time": "2026-12-28 15:55",
-     "arr_time": "2026-12-28 17:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ643",
-     "airline": "VJ",
-     "to": "SGN",
-     "dep_time": "2026-12-28 16:15",
-     "arr_time": "2026-12-28 17:40",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "JL5760",
-     "airline": "JL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 16:15",
-     "arr_time": "2026-12-28 17:40",
+     "dep_time": "2026-12-29 15:55",
+     "arr_time": "2026-12-29 17:15",
      "status": "scheduled",
      "delay": null
     },
@@ -3216,8 +3189,8 @@
      "flight": "VN432",
      "airline": "VN",
      "to": "ICN",
-     "dep_time": "2026-12-28 16:15",
-     "arr_time": "2026-12-28 22:35",
+     "dep_time": "2026-12-29 16:15",
+     "arr_time": "2026-12-29 22:35",
      "status": "scheduled",
      "delay": null
     },
@@ -3225,17 +3198,26 @@
      "flight": "VJ874",
      "airline": "VJ",
      "to": "ICN",
-     "dep_time": "2026-12-28 16:20",
-     "arr_time": "2026-12-28 22:40",
+     "dep_time": "2026-12-29 16:20",
+     "arr_time": "2026-12-29 22:40",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "BL6045",
-     "airline": "BL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 16:30",
-     "arr_time": "2026-12-28 18:05",
+     "flight": "VN166",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 16:20",
+     "arr_time": "2026-12-29 17:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "CI8856",
+     "airline": "CI",
+     "to": "HAN",
+     "dep_time": "2026-12-29 16:20",
+     "arr_time": "2026-12-29 17:45",
      "status": "scheduled",
      "delay": null
     },
@@ -3243,116 +3225,17 @@
      "flight": "VN6045",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 16:30",
-     "arr_time": "2026-12-28 18:05",
+     "dep_time": "2026-12-29 16:30",
+     "arr_time": "2026-12-29 18:05",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "K6841",
-     "airline": "K6",
-     "to": "SAI",
-     "dep_time": "2026-12-28 16:40",
-     "arr_time": "2026-12-28 18:00",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3829",
-     "airline": "VN",
-     "to": "SAI",
-     "dep_time": "2026-12-28 16:40",
-     "arr_time": "2026-12-28 18:00",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "LH7203",
-     "airline": "LH",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3179",
-     "airline": "VN",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "LX9007",
-     "airline": "LX",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VA5487",
-     "airline": "VA",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SQ173",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "NZ3469",
-     "airline": "NZ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "AI8139",
-     "airline": "AI",
-     "to": "SIN",
-     "dep_time": "2026-12-28 16:45",
-     "arr_time": "2026-12-28 20:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "HX549",
-     "airline": "HX",
-     "to": "HKG",
-     "dep_time": "2026-12-28 16:50",
-     "arr_time": "2026-12-28 19:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "EY6804",
-     "airline": "EY",
-     "to": "HKG",
-     "dep_time": "2026-12-28 16:50",
-     "arr_time": "2026-12-28 19:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VJ514",
-     "airline": "VJ",
-     "to": "HAN",
-     "dep_time": "2026-12-28 16:55",
-     "arr_time": "2026-12-28 18:15",
+     "flight": "BL6045",
+     "airline": "BL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 16:30",
+     "arr_time": "2026-12-29 18:05",
      "status": "scheduled",
      "delay": null
     },
@@ -3360,26 +3243,134 @@
      "flight": "VN176",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 17:10",
-     "arr_time": "2026-12-28 18:35",
+     "dep_time": "2026-12-29 16:40",
+     "arr_time": "2026-12-29 18:05",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "Z2825",
-     "airline": "Z2",
-     "to": "MNL",
-     "dep_time": "2026-12-28 17:25",
-     "arr_time": "2026-12-28 20:55",
+     "flight": "VN3829",
+     "airline": "VN",
+     "to": "SAI",
+     "dep_time": "2026-12-29 16:40",
+     "arr_time": "2026-12-29 18:00",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "TK9267",
-     "airline": "TK",
+     "flight": "K6841",
+     "airline": "K6",
+     "to": "SAI",
+     "dep_time": "2026-12-29 16:40",
+     "arr_time": "2026-12-29 18:00",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "LX9007",
+     "airline": "LX",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "AI8139",
+     "airline": "AI",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "JL5760",
+     "airline": "JL",
      "to": "SGN",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:05",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 18:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3179",
+     "airline": "VN",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "NZ3469",
+     "airline": "NZ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VA5487",
+     "airline": "VA",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ643",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 18:10",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "LH7203",
+     "airline": "LH",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "SQ173",
+     "airline": "SQ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 16:45",
+     "arr_time": "2026-12-29 20:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "EY6804",
+     "airline": "EY",
+     "to": "HKG",
+     "dep_time": "2026-12-29 16:50",
+     "arr_time": "2026-12-29 19:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "HX549",
+     "airline": "HX",
+     "to": "HKG",
+     "dep_time": "2026-12-29 16:50",
+     "arr_time": "2026-12-29 19:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VJ514",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 16:55",
+     "arr_time": "2026-12-29 18:15",
      "status": "scheduled",
      "delay": null
     },
@@ -3387,8 +3378,17 @@
      "flight": "VN135",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:05",
+     "dep_time": "2026-12-29 17:10",
+     "arr_time": "2026-12-29 18:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "Z2825",
+     "airline": "Z2",
+     "to": "MNL",
+     "dep_time": "2026-12-29 17:25",
+     "arr_time": "2026-12-29 20:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3396,26 +3396,8 @@
      "flight": "VN1941",
      "airline": "VN",
      "to": "CXR",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 18:45",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SK8259",
-     "airline": "SK",
-     "to": "SGN",
-     "dep_time": "2026-12-28 17:30",
-     "arr_time": "2026-12-28 19:05",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN3590",
-     "airline": "VN",
-     "to": "TPE",
-     "dep_time": "2026-12-28 17:35",
-     "arr_time": "2026-12-28 21:20",
+     "dep_time": "2026-12-29 17:30",
+     "arr_time": "2026-12-29 18:45",
      "status": "scheduled",
      "delay": null
     },
@@ -3423,8 +3405,17 @@
      "flight": "CI790",
      "airline": "CI",
      "to": "TPE",
-     "dep_time": "2026-12-28 17:35",
-     "arr_time": "2026-12-28 21:20",
+     "dep_time": "2026-12-29 17:35",
+     "arr_time": "2026-12-29 21:20",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN3590",
+     "airline": "VN",
+     "to": "TPE",
+     "dep_time": "2026-12-29 17:35",
+     "arr_time": "2026-12-29 21:20",
      "status": "scheduled",
      "delay": null
     },
@@ -3432,35 +3423,35 @@
      "flight": "AK645",
      "airline": "AK",
      "to": "KUL",
-     "dep_time": "2026-12-28 17:40",
-     "arr_time": "2026-12-28 21:40",
+     "dep_time": "2026-12-29 17:40",
+     "arr_time": "2026-12-29 21:40",
      "status": "scheduled",
      "delay": null
     },
     {
-     "flight": "VN180",
+     "flight": "TR519",
+     "airline": "TR",
+     "to": "SIN",
+     "dep_time": "2026-12-29 17:55",
+     "arr_time": "2026-12-29 21:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "SQ8393",
+     "airline": "SQ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 17:55",
+     "arr_time": "2026-12-29 21:50",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN178",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:05",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "NH9732",
-     "airline": "NH",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:05",
-     "arr_time": "2026-12-28 19:30",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VU204",
-     "airline": "VU",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:05",
-     "arr_time": "2026-12-28 19:35",
+     "dep_time": "2026-12-29 18:00",
+     "arr_time": "2026-12-29 19:25",
      "status": "scheduled",
      "delay": null
     },
@@ -3468,8 +3459,8 @@
      "flight": "CI9070",
      "airline": "CI",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:05",
-     "arr_time": "2026-12-28 19:30",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:30",
      "status": "scheduled",
      "delay": null
     },
@@ -3477,8 +3468,44 @@
      "flight": "K63180",
      "airline": "K6",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:05",
-     "arr_time": "2026-12-28 19:30",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VU204",
+     "airline": "VU",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN180",
+     "airline": "VN",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "NH9732",
+     "airline": "NH",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "TK9230",
+     "airline": "TK",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:05",
+     "arr_time": "2026-12-29 19:30",
      "status": "scheduled",
      "delay": null
     },
@@ -3486,17 +3513,8 @@
      "flight": "VZ963",
      "airline": "VZ",
      "to": "BKK",
-     "dep_time": "2026-12-28 18:10",
-     "arr_time": "2026-12-28 19:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "JL5762",
-     "airline": "JL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:15",
-     "arr_time": "2026-12-28 19:40",
+     "dep_time": "2026-12-29 18:10",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3504,8 +3522,17 @@
      "flight": "VJ633",
      "airline": "VJ",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:15",
-     "arr_time": "2026-12-28 19:40",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "JL5762",
+     "airline": "JL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
      "status": "scheduled",
      "delay": null
     },
@@ -3513,8 +3540,8 @@
      "flight": "VJ729",
      "airline": "VJ",
      "to": "DLI",
-     "dep_time": "2026-12-28 18:20",
-     "arr_time": "2026-12-28 19:25",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 19:25",
      "status": "scheduled",
      "delay": null
     },
@@ -3522,26 +3549,8 @@
      "flight": "JX704",
      "airline": "JX",
      "to": "TPE",
-     "dep_time": "2026-12-28 18:25",
-     "arr_time": "2026-12-28 22:10",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN178",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 19:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "9G983",
-     "airline": "9G",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 20:00",
+     "dep_time": "2026-12-29 18:25",
+     "arr_time": "2026-12-29 22:10",
      "status": "scheduled",
      "delay": null
     },
@@ -3549,8 +3558,8 @@
      "flight": "UO559",
      "airline": "UO",
      "to": "HKG",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 21:25",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 21:25",
      "status": "scheduled",
      "delay": null
     },
@@ -3558,8 +3567,17 @@
      "flight": "CX5559",
      "airline": "CX",
      "to": "HKG",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 21:25",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 21:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "9G983",
+     "airline": "9G",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 20:00",
      "status": "scheduled",
      "delay": null
     },
@@ -3567,8 +3585,8 @@
      "flight": "JL5770",
      "airline": "JL",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3576,53 +3594,8 @@
      "flight": "VJ520",
      "airline": "VJ",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "NH9733",
-     "airline": "NH",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "K63141",
-     "airline": "K6",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "SK8203",
-     "airline": "SK",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "VN141",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": null
-    },
-    {
-     "flight": "CI8981",
-     "airline": "CI",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": null
     },
@@ -3630,8 +3603,8 @@
      "flight": "9G934",
      "airline": "9G",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:45",
-     "arr_time": "2026-12-28 20:05",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
      "status": "scheduled",
      "delay": null
     },
@@ -3639,172 +3612,55 @@
      "flight": "FD639",
      "airline": "FD",
      "to": "DMK",
-     "dep_time": "2026-12-28 18:50",
-     "arr_time": "2026-12-28 20:35",
+     "dep_time": "2026-12-29 18:50",
+     "arr_time": "2026-12-29 20:35",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VU212",
+     "airline": "VU",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:55",
+     "arr_time": "2026-12-29 20:25",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "9G985",
+     "airline": "9G",
+     "to": "SGN",
+     "dep_time": "2026-12-29 19:00",
+     "arr_time": "2026-12-29 20:30",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "TG595",
+     "airline": "TG",
+     "to": "BKK",
+     "dep_time": "2026-12-29 19:00",
+     "arr_time": "2026-12-29 20:55",
      "status": "scheduled",
      "delay": null
     }
    ],
    "aviationstack": [
     {
-     "flight": "HX547",
-     "airline": "HX",
-     "to": "HKG",
-     "dep_time": "2026-12-28 21:05",
-     "arr_time": "2026-12-28 23:50",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "EY6824",
-     "airline": "EY",
-     "to": "HKG",
-     "dep_time": "2026-12-28 21:05",
-     "arr_time": "2026-12-28 23:50",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "KR740",
-     "airline": "KR",
-     "to": "KTI",
-     "dep_time": "2026-12-28 21:00",
-     "arr_time": "2026-12-28 23:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VN6055",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-28 22:30",
-     "status": "scheduled",
-     "delay": 135
-    },
-    {
-     "flight": "VN143",
-     "airline": "VN",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-28 22:30",
-     "status": "scheduled",
-     "delay": 5
-    },
-    {
-     "flight": "K63143",
-     "airline": "K6",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-28 22:30",
-     "status": "scheduled",
-     "delay": 5
-    },
-    {
-     "flight": "MU8985",
-     "airline": "MU",
-     "to": "SGN",
-     "dep_time": "2026-12-28 20:55",
-     "arr_time": "2026-12-28 22:30",
-     "status": "scheduled",
-     "delay": 5
-    },
-    {
-     "flight": "K6843",
-     "airline": "K6",
-     "to": "KTI",
-     "dep_time": "2026-12-28 20:50",
-     "arr_time": "2026-12-28 22:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VN3857",
-     "airline": "VN",
-     "to": "KTI",
-     "dep_time": "2026-12-28 20:50",
-     "arr_time": "2026-12-28 22:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "NX977",
-     "airline": "NX",
-     "to": "MFM",
-     "dep_time": "2026-12-28 20:45",
-     "arr_time": "2026-12-28 23:15",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "8M455",
-     "airline": "8M",
-     "to": "RGN",
-     "dep_time": "2026-12-28 20:40",
-     "arr_time": "2026-12-28 22:10",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VJ516",
-     "airline": "VJ",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:35",
-     "arr_time": "2026-12-28 21:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "H14132",
-     "airline": "H1",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:35",
-     "arr_time": "2026-12-28 21:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "W24516",
-     "airline": "W2",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:35",
-     "arr_time": "2026-12-28 21:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "A12516",
+     "flight": "A12623",
      "airline": "A1",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:35",
-     "arr_time": "2026-12-28 21:55",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 21:45",
      "status": "scheduled",
      "delay": 0
-    },
-    {
-     "flight": "JL5766",
-     "airline": "JL",
-     "to": "HAN",
-     "dep_time": "2026-12-28 20:35",
-     "arr_time": "2026-12-28 21:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "NX985",
-     "airline": "NX",
-     "to": "MFM",
-     "dep_time": "2026-12-28 20:20",
-     "arr_time": "2026-12-28 23:00",
-     "status": "scheduled",
-     "delay": 10
     },
     {
      "flight": "VN3875",
      "airline": "VN",
      "to": "SIN",
-     "dep_time": "2026-12-28 19:35",
-     "arr_time": "2026-12-28 23:35",
+     "dep_time": "2026-12-29 19:35",
+     "arr_time": "2026-12-29 23:35",
      "status": "scheduled",
      "delay": 0
     },
@@ -3812,8 +3668,8 @@
      "flight": "NZ3375",
      "airline": "NZ",
      "to": "SIN",
-     "dep_time": "2026-12-28 19:35",
-     "arr_time": "2026-12-28 23:35",
+     "dep_time": "2026-12-29 19:35",
+     "arr_time": "2026-12-29 23:35",
      "status": "scheduled",
      "delay": 0
     },
@@ -3821,8 +3677,8 @@
      "flight": "PR3361",
      "airline": "PR",
      "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:30",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
      "delay": 10
     },
@@ -3830,8 +3686,8 @@
      "flight": "K63188",
      "airline": "K6",
      "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:30",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
      "delay": 10
     },
@@ -3839,62 +3695,89 @@
      "flight": "CI8888",
      "airline": "CI",
      "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:30",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "SQ175",
-     "airline": "SQ",
-     "to": "SIN",
-     "dep_time": "2026-12-28 19:35",
-     "arr_time": "2026-12-28 23:35",
+     "flight": "HX547",
+     "airline": "HX",
+     "to": "HKG",
+     "dep_time": "2026-12-29 21:05",
+     "arr_time": "2026-12-29 23:50",
      "status": "scheduled",
      "delay": 0
+    },
+    {
+     "flight": "VN6055",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:55",
+     "arr_time": "2026-12-30 00:45",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VN143",
+     "airline": "VN",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:55",
+     "arr_time": "2026-12-29 22:30",
+     "status": "scheduled",
+     "delay": 5
+    },
+    {
+     "flight": "K6843",
+     "airline": "K6",
+     "to": "KTI",
+     "dep_time": "2026-12-29 20:50",
+     "arr_time": "2026-12-29 22:10",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "VJ516",
+     "airline": "VJ",
+     "to": "HAN",
+     "dep_time": "2026-12-29 20:35",
+     "arr_time": "2026-12-29 21:55",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "VJ623",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 21:45",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "NX985",
+     "airline": "NX",
+     "to": "MFM",
+     "dep_time": "2026-12-29 20:20",
+     "arr_time": "2026-12-29 23:00",
+     "status": "scheduled",
+     "delay": 10
     },
     {
      "flight": "AF3316",
      "airline": "AF",
      "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:30",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
      "delay": 10
-    },
-    {
-     "flight": "W16202",
-     "airline": "W1",
-     "to": "SGN",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 20:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "W16179",
-     "airline": "W1",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:45",
-     "arr_time": "2026-12-28 20:05",
-     "status": "scheduled",
-     "delay": 0
     },
     {
      "flight": "NH9733",
      "airline": "NH",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "SK8203",
-     "airline": "SK",
-     "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:40",
      "status": "scheduled",
      "delay": 10
     },
@@ -3902,8 +3785,8 @@
      "flight": "K63141",
      "airline": "K6",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:40",
      "status": "scheduled",
      "delay": 10
     },
@@ -3911,35 +3794,35 @@
      "flight": "CI8981",
      "airline": "CI",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:40",
      "status": "scheduled",
      "delay": 10
     },
     {
-     "flight": "FD637",
-     "airline": "FD",
-     "to": "DMK",
-     "dep_time": "2026-12-28 12:40",
-     "arr_time": "2026-12-28 14:25",
-     "status": "active",
-     "delay": 44
+     "flight": "W16202",
+     "airline": "W1",
+     "to": "SGN",
+     "dep_time": "2026-12-29 19:00",
+     "arr_time": "2026-12-29 20:30",
+     "status": "scheduled",
+     "delay": 0
     },
     {
-     "flight": "BL6035",
-     "airline": "BL",
-     "to": "SGN",
-     "dep_time": "2026-12-28 12:10",
-     "arr_time": "2026-12-28 13:45",
-     "status": "active",
-     "delay": 62
+     "flight": "W16179",
+     "airline": "W1",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 10
     },
     {
      "flight": "W24520",
      "airline": "W2",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": 10
     },
@@ -3947,8 +3830,8 @@
      "flight": "A12520",
      "airline": "A1",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": 10
     },
@@ -3956,8 +3839,8 @@
      "flight": "H15175",
      "airline": "H1",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": 10
     },
@@ -3965,80 +3848,134 @@
      "flight": "JL5770",
      "airline": "JL",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": 10
-    },
-    {
-     "flight": "CX5559",
-     "airline": "CX",
-     "to": "HKG",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 21:25",
-     "status": "scheduled",
-     "delay": 0
     },
     {
      "flight": "W16200",
      "airline": "W1",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 20:00",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 20:00",
      "status": "scheduled",
      "delay": 0
+    },
+    {
+     "flight": "CX5559",
+     "airline": "CX",
+     "to": "HKG",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 21:25",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "BL6035",
+     "airline": "BL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 12:10",
+     "arr_time": "2026-12-29 14:15",
+     "status": "active",
+     "delay": 69
+    },
+    {
+     "flight": "IT552",
+     "airline": "IT",
+     "to": "TPE",
+     "dep_time": "2026-12-29 19:50",
+     "arr_time": "2026-12-29 23:15",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "SQ175",
+     "airline": "SQ",
+     "to": "SIN",
+     "dep_time": "2026-12-29 19:35",
+     "arr_time": "2026-12-29 23:35",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "IT586",
+     "airline": "IT",
+     "to": "KHH",
+     "dep_time": "2026-12-29 19:15",
+     "arr_time": "2026-12-29 22:30",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "H13217",
+     "airline": "H1",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": 35
+    },
+    {
+     "flight": "W24633",
+     "airline": "W2",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": 35
+    },
+    {
+     "flight": "A12633",
+     "airline": "A1",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": 35
+    },
+    {
+     "flight": "FD637",
+     "airline": "FD",
+     "to": "DMK",
+     "dep_time": "2026-12-29 12:40",
+     "arr_time": "2026-12-29 14:25",
+     "status": "active",
+     "delay": 20
+    },
+    {
+     "flight": "H14427",
+     "airline": "H1",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 19:25",
+     "status": "scheduled",
+     "delay": 75
+    },
+    {
+     "flight": "W24729",
+     "airline": "W2",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 19:25",
+     "status": "scheduled",
+     "delay": 75
+    },
+    {
+     "flight": "A12729",
+     "airline": "A1",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 19:25",
+     "status": "scheduled",
+     "delay": 75
     },
     {
      "flight": "VN188",
      "airline": "VN",
      "to": "HAN",
-     "dep_time": "2026-12-28 19:05",
-     "arr_time": "2026-12-28 20:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "9G985",
-     "airline": "9G",
-     "to": "SGN",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 20:30",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "TG595",
-     "airline": "TG",
-     "to": "BKK",
-     "dep_time": "2026-12-28 19:00",
-     "arr_time": "2026-12-28 20:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "VU212",
-     "airline": "VU",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:55",
-     "arr_time": "2026-12-28 20:25",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "AK639",
-     "airline": "AK",
-     "to": "DMK",
-     "dep_time": "2026-12-28 18:50",
-     "arr_time": "2026-12-28 20:35",
-     "status": "scheduled",
-     "delay": 10
-    },
-    {
-     "flight": "9G934",
-     "airline": "9G",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:45",
-     "arr_time": "2026-12-28 20:05",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:30",
      "status": "scheduled",
      "delay": 0
     },
@@ -4046,26 +3983,62 @@
      "flight": "VN141",
      "airline": "VN",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:40",
-     "arr_time": "2026-12-28 20:15",
+     "dep_time": "2026-12-29 19:05",
+     "arr_time": "2026-12-29 20:40",
      "status": "scheduled",
      "delay": 10
+    },
+    {
+     "flight": "9G985",
+     "airline": "9G",
+     "to": "SGN",
+     "dep_time": "2026-12-29 19:00",
+     "arr_time": "2026-12-29 20:30",
+     "status": "scheduled",
+     "delay": 0
+    },
+    {
+     "flight": "TG595",
+     "airline": "TG",
+     "to": "BKK",
+     "dep_time": "2026-12-29 19:00",
+     "arr_time": "2026-12-29 20:55",
+     "status": "scheduled",
+     "delay": null
+    },
+    {
+     "flight": "VU212",
+     "airline": "VU",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:55",
+     "arr_time": "2026-12-29 20:25",
+     "status": "scheduled",
+     "delay": 20
+    },
+    {
+     "flight": "AK639",
+     "airline": "AK",
+     "to": "DMK",
+     "dep_time": "2026-12-29 18:50",
+     "arr_time": "2026-12-29 20:35",
+     "status": "scheduled",
+     "delay": 10
+    },
+    {
+     "flight": "9G934",
+     "airline": "9G",
+     "to": "HAN",
+     "dep_time": "2026-12-29 18:45",
+     "arr_time": "2026-12-29 20:05",
+     "status": "scheduled",
+     "delay": 0
     },
     {
      "flight": "VJ520",
      "airline": "VJ",
      "to": "HAN",
-     "dep_time": "2026-12-28 18:35",
-     "arr_time": "2026-12-28 19:55",
-     "status": "scheduled",
-     "delay": 0
-    },
-    {
-     "flight": "UO559",
-     "airline": "UO",
-     "to": "HKG",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 21:25",
+     "dep_time": "2026-12-29 18:35",
+     "arr_time": "2026-12-29 19:55",
      "status": "scheduled",
      "delay": 0
     },
@@ -4073,28 +4046,55 @@
      "flight": "9G983",
      "airline": "9G",
      "to": "SGN",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 20:00",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 20:00",
      "status": "scheduled",
      "delay": 0
     },
     {
-     "flight": "VN178",
-     "airline": "VN",
-     "to": "HAN",
-     "dep_time": "2026-12-28 18:30",
-     "arr_time": "2026-12-28 19:55",
+     "flight": "UO559",
+     "airline": "UO",
+     "to": "HKG",
+     "dep_time": "2026-12-29 18:30",
+     "arr_time": "2026-12-29 21:25",
      "status": "scheduled",
-     "delay": 20
+     "delay": 0
     },
     {
      "flight": "JX704",
      "airline": "JX",
      "to": "TPE",
-     "dep_time": "2026-12-28 18:25",
-     "arr_time": "2026-12-28 22:10",
+     "dep_time": "2026-12-29 18:25",
+     "arr_time": "2026-12-29 22:10",
      "status": "scheduled",
      "delay": 10
+    },
+    {
+     "flight": "VJ729",
+     "airline": "VJ",
+     "to": "DLI",
+     "dep_time": "2026-12-29 18:20",
+     "arr_time": "2026-12-29 19:25",
+     "status": "scheduled",
+     "delay": 75
+    },
+    {
+     "flight": "VJ633",
+     "airline": "VJ",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": 25
+    },
+    {
+     "flight": "JL5762",
+     "airline": "JL",
+     "to": "SGN",
+     "dep_time": "2026-12-29 18:15",
+     "arr_time": "2026-12-29 19:40",
+     "status": "scheduled",
+     "delay": 35
     }
    ],
    "errors": {}
